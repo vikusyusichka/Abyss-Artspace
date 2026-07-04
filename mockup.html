@@ -1,0 +1,1956 @@
+<!-- Exhibition Detail — abyss artspace (Refined) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>abyss artspace | Exhibition Detail</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Literata:ital,wght@0,200..900;1,200..900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#2B2725",
+                    "secondary-container": "#f5dbc9",
+                    "secondary-fixed": "#f8decc",
+                    "primary-fixed": "#e9e1dd",
+                    "on-tertiary-container": "#A08D7A",
+                    "on-primary": "#ffffff",
+                    "surface": "#F2EFE8",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#F2EFE8",
+                    "secondary": "#5C4A3D",
+                    "primary-container": "#2B2725",
+                    "surface-container-highest": "#D8D0C4",
+                    "on-secondary-fixed-variant": "#554337",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#d0c4be",
+                    "background": "#F2EFE8",
+                    "tertiary-container": "#322618",
+                    "on-secondary-container": "#725f51",
+                    "tertiary-fixed": "#f5dfc9",
+                    "outline": "#A08D7A",
+                    "secondary-fixed-dim": "#dbc2b1",
+                    "inverse-on-surface": "#f4f0ef",
+                    "on-background": "#2B2725",
+                    "on-primary-fixed": "#1e1b19",
+                    "surface-container-low": "#f7f3f1",
+                    "on-surface-variant": "#4d4541",
+                    "inverse-surface": "#313030",
+                    "on-primary-container": "#948e8b",
+                    "primary-fixed-dim": "#cdc5c2",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#cdc5c2",
+                    "surface-tint": "#635d5b",
+                    "surface-variant": "#D8D0C4",
+                    "tertiary": "#1c1206",
+                    "on-tertiary-fixed": "#25190c",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed": "#26190e",
+                    "surface-container-high": "#ece7e6",
+                    "on-tertiary-fixed-variant": "#534434",
+                    "surface-container": "#D8D0C4",
+                    "on-primary-fixed-variant": "#4b4643",
+                    "surface-dim": "#ddd9d8",
+                    "on-error": "#ffffff",
+                    "on-surface": "#2B2725",
+                    "tertiary-fixed-dim": "#d8c3ae",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "passe-partout-sm": "16px",
+                    "passe-partout-lg": "48px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "80px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "body-md": ["Literata"],
+                    "headline-lg": ["EB Garamond"],
+                    "label-sm": ["Literata"],
+                    "headline-md": ["EB Garamond"],
+                    "body-lg": ["Literata"],
+                    "display-lg": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["42px", {"lineHeight": "48px", "fontWeight": "500"}],
+                    "body-md": ["18px", {"lineHeight": "30px", "fontWeight": "400"}],
+                    "headline-lg": ["56px", {"lineHeight": "64px", "fontWeight": "500"}],
+                    "label-sm": ["13px", {"lineHeight": "18px", "letterSpacing": "0.12em", "fontWeight": "600"}],
+                    "headline-md": ["36px", {"lineHeight": "44px", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "36px", "fontWeight": "400"}],
+                    "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #F2EFE8;
+            /* Subtle paper grain texture */
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            color: #2B2725;
+        }
+        
+        .passe-partout {
+            background-color: #D8D0C4; /* Warm cream surface-container */
+            padding: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .artwork-border {
+            border: 1px solid #A08D7A; /* Sepia on-tertiary-container */
+        }
+
+        .ink-line {
+            height: 1px;
+            background-color: #A08D7A;
+            width: 90%;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* Micro-interactions */
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+        }
+
+        /* Warm tint for images */
+        .warm-tint {
+            filter: sepia(0.15) brightness(0.98) contrast(1.02);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="bg-surface/80 backdrop-blur-sm flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-full border-b border-on-tertiary-container/20 fixed top-0 z-50">
+<div class="font-headline-md text-headline-md font-medium text-primary cursor-pointer">abyss artspace</div>
+<nav class="hidden md:flex gap-10">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-primary border-b border-primary pb-1 transition-colors duration-300" href="#">Exhibitions</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-primary transition-colors duration-300" href="#">Artists</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-primary transition-colors duration-300" href="#">Open Call</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-primary transition-colors duration-300" href="#">Courses</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-primary transition-colors duration-300" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer active:opacity-70">menu</span>
+</div>
+</header>
+<main class="mt-40 mb-20 flex-grow px-margin-mobile md:px-margin-desktop max-w-[1600px] mx-auto w-full">
+<!-- Exhibition Hero Header -->
+<section class="mb-24 flex flex-col md:flex-row items-baseline justify-between gap-gutter">
+<div class="max-w-4xl">
+<p class="font-label-sm text-label-sm uppercase text-on-tertiary-container mb-6">Current Exhibition · Oct 12 — Dec 20, 2024</p>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-10 leading-[1.1]">Ephemeral Anatomies: <br/>The Botanical Archives</h1>
+<div class="flex flex-wrap gap-x-12 gap-y-4 mb-12">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase mb-1">Artists</span>
+<p class="font-body-lg text-body-lg text-secondary font-medium italic">Clara Valero, Mateo Sanz, Elena Morell</p>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase mb-1">Curated by</span>
+<p class="font-body-lg text-body-lg text-primary">Dr. Julian Alcaraz</p>
+</div>
+</div>
+<div class="ink-line mb-12 opacity-60"></div>
+<div class="max-w-2xl">
+<p class="font-body-lg text-body-lg text-primary/80 leading-relaxed">
+                        A sensory exploration of the intersection between organic decay and human preservation. Through a series of large-scale botanical studies and fragmented ceramic sculptures, the exhibition invites visitors to dwell in the silent transition between the living and the archival. This collection represents two years of tactile research in the Mediterranean marshes of Valencia.
+                    </p>
+</div>
+</div>
+<div class="hidden md:flex flex-col items-end text-right">
+<button class="px-8 py-4 bg-[#5C4A3D] text-on-primary font-label-sm text-label-sm uppercase tracking-widest transition-all hover:opacity-90 hover:shadow-lg">Request Catalog</button>
+</div>
+</section>
+<!-- Gallery Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-24 gap-x-12">
+<!-- Artwork 1 -->
+<div class="group flex flex-col">
+<div class="passe-partout artwork-border mb-6 aspect-[4/5] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center shadow-sm hover-lift cursor-zoom-in warm-tint" data-alt="Botanical illustration of a dried palm leaf" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDNfjjUJnTc5BF-NxVUGP4TcfUJWr6EGE8q88VdfNfEYOwTx3z0Ob4naOV7VKDmxDFpwX1bvgAXIlyrkaYy2k64TbeLorQn4BwF_DIDGMQTQYvzCyNCQMDoJNV7xRuiLDdiwjsE3_Lh4IWcCeJi9qXssd4QrzxbKQ5F_cMvJM3wJhws1OblQ6UiIIrViUCRUhqfJlbOC9ASBFynGFcK8dLW8bi2w-qYQ3h0Mx8mIgeCcE0dc2-DrV3RoTd9Vm8siPneT30oFGn1PO66')">
+</div>
+</div>
+<div class="pl-2">
+<h3 class="font-body-md text-body-md text-primary mb-1 italic">Fragment 01: The Wilt</h3>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-tight">Charcoal and Ink on Pressed Paper · 2024</p>
+</div>
+</div>
+<!-- Artwork 2 (Asymmetric shift) -->
+<div class="group flex flex-col md:mt-16">
+<div class="passe-partout artwork-border mb-6 aspect-square overflow-hidden">
+<div class="w-full h-full bg-cover bg-center shadow-sm hover-lift cursor-zoom-in warm-tint" data-alt="Minimalist ceramic shard" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBsfL6qjluvn8IeVeGlExkoa16liN6u2k9CP61X8Q17UPwtTuDj3vz2PvVrEyQ3O_lt_Gq62SAmSqnhXjDpajphlo7eGVz4Qr-IEMMpo1W-S6OQtwWI8GMy14_TvEuudkHtJuO9eYfUeXOMfRVBeBvWqodxFkiK_jWFfDCTt82gxH27KdpMotiVgm_CKPJvdHRA5mFKQZQt21ZC7SWKwMHIp7mOzLcYQO21qcgfyK9PGdi2WlnUf_qmSK1X6JAbGMLmKMhOG53TfR5P')">
+</div>
+</div>
+<div class="pl-2">
+<h3 class="font-body-md text-body-md text-primary mb-1 italic">Vessel Study IV</h3>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-tight">Oxidized Stoneware · 2023</p>
+</div>
+</div>
+<!-- Artwork 3 -->
+<div class="group flex flex-col">
+<div class="passe-partout artwork-border mb-6 aspect-[3/4] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center shadow-sm hover-lift cursor-zoom-in warm-tint" data-alt="Abstract ink painting of root systems" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBS_v0I8aN6Toc5DRzlzB9gu19K70Ri7ONDwriQc9GtM9rpUrim_23OsbE9cA7NWTRfiBKLPxyjSbRib3Fgcior30u0LchjDVivPXhhPSqJIqZcUu5cqEore28zwPpOpYqHPKdThDjL6XXxUmm8D7r44TfJ8qTaggU24NSBwuv7jEqU62AtoeWKhMOTtKFOMWn5eqpkA9DDKSLWA1i7fMgiqJlLBoHWzHnkM-lwAJ71QFEeRta23MnN4yZrc1hR-BEGpJkY4NG5Ljiy')">
+</div>
+</div>
+<div class="pl-2">
+<h3 class="font-body-md text-body-md text-primary mb-1 italic">Subterranean Threads</h3>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-tight">Japanese Ink on Canvas · 2024</p>
+</div>
+</div>
+<!-- Artwork 4 (Wide shift) -->
+<div class="group flex flex-col lg:col-span-2">
+<div class="passe-partout artwork-border mb-6 aspect-[16/9] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center shadow-sm hover-lift cursor-zoom-in warm-tint" data-alt="Panoramic landscape of marshland" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAfT5kZyk1XtSyZmcZWUv-KiEmpY2kA0N9WIWun1atYftKZ_PwUEO2ZnXJ-3vNJgz2E7tky5Ouh1hSgqtlfyZMzNXWoqk2jzqUusHbcrnoo6-KDaNDMAS3PxlX0Sku6X3ZZnCsQIQHHAMjUW3IpoDL0dpH9xOCzKlvLqkqUNR8vx9Es6JQrWvWPx433jhhgphmS5lDe6mY6RmO5LmTOZ0MRxUposAJpXpiZXC6XF8D7CDsGUllHKmG-MfqCzxFWww1c7E4Q6UuL3ael')">
+</div>
+</div>
+<div class="pl-2">
+<h3 class="font-body-md text-body-md text-primary mb-1 italic">Albufera Horizon No. 7</h3>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-tight">Silver Gelatin Print · 2023</p>
+</div>
+</div>
+<!-- Artwork 5 -->
+<div class="group flex flex-col">
+<div class="passe-partout artwork-border mb-6 aspect-[4/5] overflow-hidden">
+<div class="w-full h-full bg-cover bg-center shadow-sm hover-lift cursor-zoom-in warm-tint" data-alt="Macro study of a seed pod" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCOUlo6sY7-ZLHUZU0KMc0kWdwPcBU2edu2dvhsv3vuflR7EMvFhkDIgsMjW_GL27hdc4Z-yt9sjvXFaceF-gsntI6fKU3NJno_Pj6qBE4z1pS3wa0VJY2lwBNjSql1xmzNbX8DIDJ2iwZRlNqS3LD1dOOZO7HDjNvINjIREQ9-Af29rHjoHH9cekotkKC-Bx6uvBR93W233l-txSLiG8GO_YyhrFwBeZqtBFvbTar4Re5ov8jDThsfSwBqS0rD_WXfJmdUb93Bp7ld')">
+</div>
+</div>
+<div class="pl-2">
+<h3 class="font-body-md text-body-md text-primary mb-1 italic">Latent Potential</h3>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-tight">Graphite on Vellum · 2024</p>
+</div>
+</div>
+</section>
+<!-- CTA / Footer Link -->
+<section class="mt-32 mb-12 flex flex-col items-center">
+<div class="ink-line mb-16 opacity-40"></div>
+<h2 class="font-headline-md text-headline-md text-primary mb-6 text-center italic">Join us for the closing reception.</h2>
+<p class="font-body-md text-body-md text-primary/80 mb-10 text-center max-w-lg">Dec 20th, 19:00 — 21:00. <br/>A conversation with the artists and wine from the Requena region.</p>
+<a class="px-10 py-4 bg-[#5C4A3D] text-on-primary font-label-sm text-label-sm uppercase tracking-widest transition-all hover:opacity-90 hover:shadow-lg" href="#">RSVP Event</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-on-tertiary-container/20 w-full mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-12 gap-gutter max-w-[1600px] mx-auto w-full">
+<div class="font-headline-md text-headline-md text-primary">abyss artspace</div>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-secondary transition-colors" href="#">Instagram</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-secondary transition-colors" href="#">Contact</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-secondary transition-colors" href="#">Privacy</a>
+</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container">
+                © abyss artspace. Valencia, ES.
+            </div>
+</div>
+</footer>
+<script>
+        // Subtle parallax or scroll reveal logic for the images
+        document.addEventListener('DOMContentLoaded', () => {
+            const artworks = document.querySelectorAll('.hover-lift');
+            
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100');
+                        entry.target.classList.remove('opacity-0');
+                    }
+                });
+            }, observerOptions);
+
+            artworks.forEach(art => {
+                art.classList.add('transition-all', 'duration-1000', 'opacity-0');
+                observer.observe(art);
+            });
+        });
+    </script>
+</body></html>
+
+<!-- Exhibitions — abyss artspace (Refined) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Exhibitions | abyss artspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#2B2725",
+                        "secondary-container": "#f5dbc9",
+                        "secondary-fixed": "#f8decc",
+                        "primary-fixed": "#e9e1dd",
+                        "on-tertiary-container": "#9f8c79",
+                        "on-primary": "#ffffff",
+                        "surface": "#F2EFE8",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#F2EFE8",
+                        "secondary": "#5C4A3D",
+                        "primary-container": "#2B2725",
+                        "surface-container-highest": "#D8D0C4",
+                        "on-secondary-fixed-variant": "#554337",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#A08D7A",
+                        "background": "#F2EFE8",
+                        "tertiary-container": "#322618",
+                        "on-secondary-container": "#725f51",
+                        "tertiary-fixed": "#f5dfc9",
+                        "outline": "#7f7570",
+                        "secondary-fixed-dim": "#dbc2b1",
+                        "inverse-on-surface": "#f4f0ef",
+                        "on-background": "#2B2725",
+                        "on-primary-fixed": "#1e1b19",
+                        "surface-container-low": "#f7f3f1",
+                        "on-surface-variant": "#5C4A3D",
+                        "inverse-surface": "#313030",
+                        "on-primary-container": "#948e8b",
+                        "primary-fixed-dim": "#cdc5c2",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#cdc5c2",
+                        "surface-tint": "#635d5b",
+                        "surface-variant": "#D8D0C4",
+                        "tertiary": "#1c1206",
+                        "on-tertiary-fixed": "#25190c",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#26190e",
+                        "surface-container-high": "#ece7e6",
+                        "on-tertiary-fixed-variant": "#534434",
+                        "surface-container": "#f1edec",
+                        "on-primary-fixed-variant": "#4b4643",
+                        "surface-dim": "#ddd9d8",
+                        "on-error": "#ffffff",
+                        "on-surface": "#2B2725",
+                        "tertiary-fixed-dim": "#d8c3ae",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "sepia-divider": "#A08D7A",
+                        "museum-paper": "#F2EFE8",
+                        "matted-surface": "#D8D0C4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "passe-partout-sm": "16px",
+                        "passe-partout-lg": "48px",
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "80px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["EB Garamond", "serif"],
+                        "body-md": ["Literata", "serif"],
+                        "headline-lg": ["EB Garamond", "serif"],
+                        "label-sm": ["Literata", "serif"],
+                        "headline-md": ["EB Garamond", "serif"],
+                        "body-lg": ["Literata", "serif"],
+                        "display-lg": ["EB Garamond", "serif"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #F2EFE8;
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            color: #2B2725;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .divider-short {
+            width: 90%;
+            height: 1px;
+            background-color: #A08D7A;
+            margin-right: auto;
+        }
+        .passe-partout {
+            background-color: #D8D0C4;
+            padding: 48px;
+            border: 1px solid #A08D7A;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .art-card:hover .passe-partout {
+            background-color: #CDC5B9;
+        }
+        .filter-tab {
+            position: relative;
+            padding-bottom: 4px;
+        }
+        .filter-tab.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background-color: #2B2725;
+        }
+        img.warm-tint {
+            filter: sepia(0.2) contrast(1.1) brightness(0.95);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-body-md selection:bg-secondary-container">
+<!-- TopNavBar -->
+<header class="bg-surface/90 backdrop-blur-sm flex justify-between items-center w-full px-margin-desktop py-6 max-w-full docked full-width top-0 border-b border-on-tertiary-container/30 z-50">
+<a class="font-headline-md text-headline-md font-medium text-primary" href="#">abyss artspace</a>
+<nav class="hidden md:flex gap-10">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-primary border-b border-primary pb-1 hover:text-secondary transition-colors duration-300" href="#">Exhibitions</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-primary transition-colors duration-300" href="#">Artists</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-primary transition-colors duration-300" href="#">Open Call</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-primary transition-colors duration-300" href="#">Courses</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-primary transition-colors duration-300" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary">menu</button>
+</div>
+</header>
+<main class="flex-grow px-margin-mobile md:px-margin-desktop py-12">
+<!-- Header & Filters -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-on-tertiary-container block mb-2">Curated View</span>
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg tracking-tight">Exhibitions</h1>
+</div>
+<div class="flex gap-8 border-b border-sepia-divider/30 pb-2">
+<button class="filter-tab active font-label-sm text-label-sm uppercase text-primary">Current</button>
+<button class="filter-tab font-label-sm text-label-sm uppercase text-on-tertiary-container hover:text-primary transition-colors">Past</button>
+<button class="filter-tab font-label-sm text-label-sm uppercase text-on-tertiary-container hover:text-primary transition-colors">Upcoming</button>
+</div>
+</div>
+<div class="divider-short"></div>
+</section>
+<!-- Exhibition Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-x-24 gap-y-32">
+<!-- Exhibition Card 1 -->
+<article class="art-card group cursor-pointer">
+<div class="passe-partout mb-8 aspect-[4/5] flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover warm-tint grayscale contrast-125 hover:scale-105 transition-transform duration-700" data-alt="A large-scale minimalist oil painting with thick impasto textures in shades of bone white and deep charcoal, displayed in a brightly lit, high-ceilinged contemporary art gallery in Valencia. The lighting is crisp and cool, emphasizing the tactile nature of the paint. The composition is asymmetrical and evokes a sense of quiet, contemplative void. Professional museum aesthetic with high-key lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4P42Mw6fJwYbeeBB_wrTlictr6ebg32mkIMweLxtNfsljD9DJdWoCkb0uD_CLYkIsCyqZuem-p5jP6NTkM2WZDd54w_0kOCosIWJG9kc6khRsRPinDlVPaCrwDnjZPeY7GvRTW8F5eVNwawQQTDlYkZgyFOhYeu4B46kXquDrpi3KD5ouoCWkxoTpBsMFMoVN86pnDH3UZKuk-ign7opywRoO8q6x_prJs7p29WimWfzcVa8gCSHBfZ4eoQM9RYeq9QnQboOclFEz"/>
+</div>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+<div class="max-w-md">
+<span class="inline-block px-3 py-1 border border-sepia-divider mb-4 font-label-sm text-label-sm text-secondary uppercase">Current</span>
+<h2 class="font-headline-md text-headline-md mb-2 group-hover:italic transition-all">The Architecture of Silence</h2>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase mb-4">Elena Vassiliev • Solo Exhibition</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-primary uppercase">Oct 12 — Dec 15</p>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase">Main Gallery</p>
+</div>
+</div>
+</article>
+<!-- Exhibition Card 2 -->
+<article class="art-card group cursor-pointer lg:mt-32">
+<div class="passe-partout mb-8 aspect-[4/5] flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover warm-tint grayscale brightness-90 hover:scale-105 transition-transform duration-700" data-alt="A conceptual installation involving delicate glass spheres suspended by thin copper wires in a darkened gallery space. Subtle warm spotlights catch the glass, creating intricate caustic patterns on the museum-paper finished walls. The aesthetic is botanical noir, sophisticated and hushed, featuring a palette of dark umber and warm amber highlights. High-end art photography style with shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEft3IwERCR41FLQHPvqh7vsqi5RYerb1K7q0PMwc12aWdJ1NC9TPGbw--8AJOfpJT6fevZ23_HfUNSiilyFk2YN1-RxiS4Tkn0J3OmO2M1z7MZYrNlVoEx2KsdS0T80Mpo2Rg8WiUV0BDVLkI5abaFjdJ2_EaU2rlglVtjDwC8l5nraKFm6g72f0gU2zI0kGAkv3Cu-V9o8qHc09akhEm1er-Bm3QK6TO14sF7ALEc8wcgC7dMKulZCgnq9N_MI0J61pDE3VrsSE4"/>
+</div>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+<div class="max-w-md">
+<span class="inline-block px-3 py-1 border border-sepia-divider mb-4 font-label-sm text-label-sm text-secondary uppercase">Current</span>
+<h2 class="font-headline-md text-headline-md mb-2 group-hover:italic transition-all">Echoes of the Botanical</h2>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase mb-4">Group Installation • Curated by Marc Serra</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-primary uppercase">Nov 05 — Jan 20</p>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase">North Wing</p>
+</div>
+</div>
+</article>
+<!-- Exhibition Card 3 -->
+<article class="art-card group cursor-pointer">
+<div class="passe-partout mb-8 aspect-square flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover warm-tint hover:scale-105 transition-transform duration-700" data-alt="Black and white macro photography of weathered limestone textures from the Mediterranean coast. The image is high-contrast, revealing deep crevices and ancient geological patterns. It is presented with a thick off-white mat board border in a minimalist frame. The lighting mimics natural afternoon sun through a skylight, casting soft linear shadows across the gallery floor. Editorial art gallery photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByLWJcgRKKUleZL9JIuLkYrx2oB-PKRNIRGNojzQa2yZOW6I1iXty26UUPi3EIRK8EfVSWIUKXU1Ybca9ceAHJfdqpV_8tBdHD4Jf2e7nQr9HzbJ4yX0AsEu7YN4pwIjoq60yHa0FhLnWeTsztT52KLivQHzT9Nfzyt3UI1Qd-2A1oGvVLOaTopiwkc8CG6Fbyw1jiwUMW4y7PsQtwlhm0qPccsHjcjFLF4JPYmG1i2r2nfpcd-LYzzjsYPmj_Ywss4MzBnyHCqoOh"/>
+</div>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+<div class="max-w-md">
+<span class="inline-block px-3 py-1 border border-sepia-divider mb-4 font-label-sm text-label-sm text-on-tertiary-container uppercase">Past</span>
+<h2 class="font-headline-md text-headline-md mb-2 group-hover:italic transition-all">Lithos: Fragmented Memory</h2>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase mb-4">Pau Riba • Photography</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase italic line-through">Aug 10 — Sep 30</p>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase">Studio Space</p>
+</div>
+</div>
+</article>
+<!-- Exhibition Card 4 -->
+<article class="art-card group cursor-pointer lg:mt-32">
+<div class="passe-partout mb-8 aspect-[3/4] flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover warm-tint grayscale hover:scale-105 transition-transform duration-700" data-alt="A series of abstract charcoal drawings on heavy grain paper, characterized by aggressive yet rhythmic strokes and deep, velvety blacks. The drawings are arranged in a precise grid on a pale beige gallery wall. The atmosphere is quiet and intellectual, evoking the feeling of a private archive. Low-key lighting with focused spots on the paper texture. Minimalist and refined noir aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO62NDG_DkP2qtGS7vDHUHhs7Tz0pEsTpckOUBIk6NDDnXYwrOHHZdqUokCYVwFsQv2g_1cNRmQG1z5AJoNscisMtGbsdSje8zils2Zi-0emEOxIuidTX3-VEnATQhIQwuH1qB-4C0KbV2HdKLel9soPJaKYtCDaFi2Oz2p_l97Bt6zdYa51gcuhldmjlWLbinOOirOYjTZPeVOeDOPdZR_7JWwZ5Lk3m7E88xW89_YuE578zyI2zmaRnysuhnY-T8R0LRL7In_mRs"/>
+</div>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+<div class="max-w-md">
+<span class="inline-block px-3 py-1 border border-sepia-divider mb-4 font-label-sm text-label-sm text-on-tertiary-container uppercase">Past</span>
+<h2 class="font-headline-md text-headline-md mb-2 group-hover:italic transition-all">Ink &amp; Entropy</h2>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase mb-4">Sofia Mendez • Paper Works</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase italic line-through">June 15 — July 28</p>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase">Lower Level</p>
+</div>
+</div>
+</article>
+</section>
+<!-- Newsletter / CTA Section -->
+<section class="mt-48 mb-24 max-w-2xl mx-auto text-center">
+<div class="h-[1px] bg-sepia-divider mb-12 w-1/4 mx-auto"></div>
+<h3 class="font-headline-md text-headline-md mb-6">Stay informed of new openings</h3>
+<p class="font-body-lg text-body-lg text-on-secondary-container mb-8 px-8">Receive private viewing invitations and seasonal exhibition catalogs directly to your inbox.</p>
+<form class="flex flex-col sm:flex-row gap-4 items-center justify-center">
+<input class="bg-transparent border-b border-primary text-primary font-body-md py-3 px-2 w-full sm:w-80 focus:outline-none focus:border-secondary transition-colors placeholder:text-on-tertiary-container/50" placeholder="Email Address" type="email"/>
+<button class="bg-secondary text-on-primary px-8 py-3 font-label-sm text-label-sm uppercase tracking-widest hover:bg-primary transition-colors duration-300 w-full sm:w-auto" type="submit">Subscribe</button>
+</form>
+</section>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 gap-gutter full-width mt-auto border-t border-on-tertiary-container/30 bg-surface">
+<div class="font-headline-md text-headline-md text-primary">abyss artspace</div>
+<div class="flex gap-12 font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container">
+<a class="hover:text-secondary transition-colors" href="#">Instagram</a>
+<a class="hover:text-secondary transition-colors" href="#">Contact</a>
+<a class="hover:text-secondary transition-colors" href="#">Privacy</a>
+</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container">
+            © abyss artspace. Valencia, ES.
+        </div>
+</footer>
+<script>
+        // Filter tab switching logic
+        const tabs = document.querySelectorAll('.filter-tab');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => {
+                    t.classList.remove('active', 'text-primary');
+                    t.classList.add('text-on-tertiary-container');
+                });
+                tab.classList.add('active', 'text-primary');
+                tab.classList.remove('text-on-tertiary-container');
+            });
+        });
+    </script>
+</body></html>
+
+<!-- Home — abyss artspace (Refined) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>abyss artspace | Valencia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Literata:ital,wght@0,200..900;1,200..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #F2EFE8;
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            color: #2B2725;
+        }
+        .passe-partout {
+            padding: 24px;
+            background-color: #EBE7DF;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .art-card:hover .passe-partout {
+            background-color: #E2DDD3;
+        }
+        .divider-short {
+            height: 1px;
+            background-color: #9f8c79;
+            opacity: 0.4;
+            width: 90%;
+        }
+        .custom-cursor {
+            width: 20px;
+            height: 20px;
+            border: 1px solid #5C4A3D;
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            mix-blend-mode: multiply;
+            transition: transform 0.1s ease;
+        }
+        .sepia-tint {
+            filter: sepia(0.4) contrast(0.95) brightness(0.95);
+        }
+        .group:hover .sepia-tint {
+            filter: sepia(0.2) contrast(1) brightness(1);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-secondary-container selection:text-on-secondary-container overflow-x-hidden">
+<div class="custom-cursor hidden md:block" id="cursor"></div>
+<!-- TopNavBar -->
+<header class="bg-[#F2EFE8]/80 backdrop-blur-md border-b border-[#5C4A3D]/10 flex justify-between items-center w-full px-8 md:px-20 py-6 max-w-full sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<img alt="abyss artspace logo" class="h-10 md:h-12 w-auto object-contain" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAACgCAYAAAAisjrVAAAQAElEQVR4AeydCXxcVdn/n+fOJOlCS1GgLFXaZJZmgiiCggtY5C8uKIIKIiJNgVdQQKENpQtIitAUuqEssrdFX2QTERCVRcGFVf2DkEkzM0kL1MqiAl3TZOY+7+9Mcid3JjOTyT6TPPO5595zz/Kcc77n3vOc5d47FulPCSgBJaAElEA/CKgC6Qc0jaIElIASUAJEqkD0KlACI0VA01UCJU5AFUiJV6BmXwkoASUwUgRUgYwUeU1XCSgBJVDiBEpYgZQ4ec2+ElACSqDECagCKfEK1OwrASWgBEaKgCqQkSKv6SqBEiagWVcChoAqEENBjRJQAkpACfSZgCqQPiPTCEpACSgBJWAIqAIxFIbbaHpKQAkogVFAQBXIKKhELYISUAJKYCQIqAIZCeqaphJQAiNFQNMdRAKqQAYRpopSAkpACYwlAqpAxlJta1mVgBJQAoNIQBXIIMIcC6K0jEpACSgBh4AqEIeEHpWAElACSqBPBFSB9AmXBlYCSkAJjBSB4ktXFUjx1YnmSAkoASVQEgRUgZRENWkmlYASUALFR0AVSPHVieZoaAioVCWgBAaZgCqQQQaq4pSAElACY4WAKpCxUtNaTiWgBJTAIBMoWIEMcroqTgkoASWgBEqcgCqQEq9Azb4SUAJKYKQIqAIZKfKarhIomIAGVALFSUAVSHHWi+ZKCSgBJVD0BFSBFH0VaQaVgBJQAsVJYCwokOIkr7lSAkpACZQ4AVUgJV6Bmn0loASUwEgRUAUyUuQ1XSUwFghoGUc1AVUgo7p6tXBKQAkogaEjoApk6NiqZCWgBJTAqCagCqSoq1czpwSUgBIoXgKqQIq3bjRnSkAJKIGiJqAKpKirRzOnBJTASBHQdHsnoAqkd0YaQgkoASWgBLIQUAWSBYo6KQEloASUQO8EVIH0zkhD9IeAxlECSmDUE1AFMuqrWAuoBJSAEhgaAqpAhoarSlUCSkAJjBSBYUtXFciwodaElIASUAKji4AqkNFVn1oaJaAElMCwEVAFMmyoNaFSIaD5VAJKoDACqkAK46ShlIASUAJKIIOAKpAMIHqqBJSAElAChREYfAVSWLoaSgkoASWgBEqcgCqQEq9Azb4SUAJKYKQIqAIZKfKarhIYfAIqUQkMKwFVIMOKWxNTAkpACYweAqpARk9dakmUgBJQAsNKQBWIC7dalYASUAJKoHACqkAKZ6UhlYASUAJKwEVAFYgLhlqVgBIYKQKabikSUAVSirWmeVYCSkAJFAEBVSBFUAmaBSWgBJRAKRIYFQokFPBdClNfihUwSHlWMUpACSiBYScwKhTIsFPTBJWAElACSoBUgehFoASUgBIYCIExHFcVyBiq/GCw8tCaoP+SA32+qjFUbC2qElACQ0RAFcgQgS0WsTNn7v/e6qDv/JqA/wUveZ5Hvi5LMFfiqJsSUAJKYEAEVIEMCF/xRk6ONgL+X3hkwusW8Wpi+mBx5lZzpQSUQKkSsEo145rv3gmI0IO22KcK0ebeQ2sIJaAElEDfCBSFAsG8PNq4vmV8sEMXQx4Gs0zNza1/DUeja5siLXeJbV8/mLJVVnERONDvrw6FQuXFlSvNTSkQGGgei0KBNDZHeSQbcJO2ycNAYRZrfItpU7HmTfM1YAJeYXlCtm9/74AlqQAl0EcCRaFATJ5NA24acmMfTmPSNGkPZ5rDnpZY24Y9TU1wWAhUB6pOIea9hyUxTUQJZBAoGgVi8mUactOgG/twmFDAZ5s0hyOtkUxDLImPZPqjNu2RLxgGlzx/5LOhORirBIpKgZhKMA36cCgRozzCkVjRld8wGGwjYncMtkyVN/IEqv1VC5m5ZuRzojkYqwSKsgEdYiXCY0l5jNULe7SXOxSoPNqyrEtHezm1fMVNYAQVSH4wQ6REjPKIl/LIw+fz7TXT5/tYMDgjOG3atPH5KRbue2BV1fvMuyOI4YUpig1lragJVH4kEAjs6c7QQVOnTjTld7vlsFs1gRkf9Pv9PV6crPb5PpwjTn+dORg8YIapm5kzp0+HkD5zDAVmfDQYfN9+iJvaQtOmvce4GxaOY7XffySR9SDOy2D6vE2fPn1KDbjut99+E9yRkca0A2fMmOp2c9sPISozaZuj2x12NmUG08MzZcKv4O2gqVMnhpIMZhxkXoAtOGKOgObJNCOvqqpqoGtEHPL5aoxBUn2uV8QZtZtVzCUbZCXiKA9PMZc5S964OlB1Qk3Q97tQ0P/vCg+/6fHwU17yrt994vgdoYD/j6Gg71TE61ddhvz+2pqALyZe61UveZ4PBf1vQ+ZDM/2VX4HMtA2N9kGhoO+JvCbgfygtUtdJ9YwZB+SM5/Md3BUseQgFqz6H8j5fbtEOYs9zZSxvIY+vw80wuDw+ZdIdHvHOTQbOsjOfajFlCAV824i9L0BOSyjo3xIK+p6C24pQ0P8j9vAdWaL2yck0lsjXOaGA/1nkbZuXyls9qBuPlG2oCfp3hoK+e9CAHZFPqGk0kzKCvmZm77NeKT/WhA8Gg5NCAd8tPHH8f4w7yvBmjc93ZrW/ajGz/J6Z0zoPPK7sF0ivu24CviuMHJfh6qB/fk3A3zKxouxtAtcpu03YZs4RD/n0Lamw+Ne213u0K07Smqy7gK+hLeDbZFn05Ls+35SkBxFXB3zfRfwNpsyWh5/eY9LE7TW4npDW96mA38yqqkNqAv47IOOVxJTJ20xZcW2/6JEJ/0b5ozALp0PhFSAqGSRUVeWDrOth/krx9h1G3jiv9UYo6N8MWT8113AyYC87pDkO4X8QCvgfQ9wtuF5eNqarXv9RHfSd0YuIMeHdr0ZnOMkMkhKxQgGfGXmUlPIITZ++D26usMXWfSRULSIXJHjHnh3C00jsWiLBDUJHMPFPQwH/k+aiL7RuTNhQ0Hc3W7SGmFPfxmKi3ZjpWI/lMQ3SbaaRdGQ2N294yU7QQhaeysSfchsiPpBtvnHLjp0nUpZf04YNr3TYfDq8WlLxhPcQsa8Kx2Ivwj251QR815HwwyL0DJN9+PZdHeMlbvtR1kvgdhgTLWbi45KBs+xqAlWzbQ+HicUD2cfJf9+ZZHjZNp2C4Hsy8zwm+h7sA9ow0piFBvhfYHcts3TYtv1lzztbdrM7EgGy5UoI9zLx15i9UPD+5ThP22ZWVgZQ1mvjUya/npRBHHAF8HjE/gXyeobjBvtksegnzPRZYvozCbU6fr0dfT7fZNT1XyyRhUL29YmORPDd7Tsn2Jb9QWG6D7K+ysw/gNyDXLKgHCq/UBP0PcBlnlb4L6D0p71Mh2ydxXwdynmAKx4hXBUalqtDAd+dSLuCsv+smqD/Xo/X+quQnIA83NBuUxXqew8h+2gh2og0fTBLJ5Z7XwoEps+kXn4hv/8U8lp/J2LToXpRSE4Xm04XoZtI5D2QdaqXvC+GAv4biYgpx8+MpCYgTWI+m8T+La6db+BaOg/y/oYopl4/YBHfEkL5QnvttRvcxuxmlULJe1Mi4UhsCUx9jrIY5dEO/9JSHqFQOVd47yWmrhsn8aWmSOyn69f/8z+RSOSfjZGWdbbIN50yM9MnJ5Z5Fjnn+Y4iwrhB7mTiE2FPiNALOG7JjAP/OVN2m/gXuDvsZH0s9nSc27+AG/xfcHdv9zZGoz/ftGnTTrej2x6NRluZ5DbjhvR22h3x45oirQ/j3IYhNABnEfN3YTf1eV5jpPX5jRs3toVbWmIo781QBB+G33aYrNvMmZUfEOIbSeTP4ebYsU3R1sfCb721zfBaH40+tGNX/CCU9bmskfvgaKZr0Nu+l5knC9Hmt7fuOMak9Y833tje1NoabYzGFkCJXO2IZKK6mmDVUc45GvPjrDLrJsTdE3md6Lg7x1DQv4SYDheSVx03c0R6XttKnIayzbKFbjBujpG2jq8a95SJxBY7fhi93MTEH0vYdHw40rJyfWtrxNTT+vWtL4WboxfaYn/NCescQwH/DUyeK9CwH4F0e7QToYBvOdy/hXq0EeZFQmeGMn7w/3q5R1Ic3N4oo1GyXzVuwrwgHIk1mOtj48aN74SbW36foLZPQHbntcQ8zUtlptE3wbMZD+TdwBb9L/LyAnUkDgw3x85oirTcHo5G14Qj0bMQaQlMcmOmb0N5r0yeZOxC/qrzIOcp8N9itccPDkdbVphrJxxpuRYyDxXbTnU+mPnrtMeU+zJEjKnTHhdGsZa+sZ8vG+JCN8qj5OYtJb7rBCL+BJmfyDuNkQ24Sc1Jt8ENcj9umCbHRSw+3rHnO1oWXwL/L+EGXRonax/cYAeHI7EpIvHDIC8tHWb6EBr2MxE+tTU3v7JBxDYNfcoN8XzdJ7ltNvFBSV+Wm8yoJGnv3Flk0YpOq/145zF9bxoYEvuCdNfuM8u2rmTmCjRIf4CrDZO2oXFqQ8OOHqkk0jz6eGKJdz4Tdb64J/Ts5s2bd2SKiFu7lot0pyPCqSnBcHPsAZhZYH4y4l0G49q4GiffROPlR5hKmwTllbfhhjZarl+/fuPGpL3AHeruMDD5OoLHofyfxLHHtj7aeh+UVdqUHq6Js2AObozE9iQh8xHOVLwK5iMhc54IrU3wrvc1RqIfEk85Rg7yLSHalgpoLMLf7lo7MGdJg1HJXuBXlzzBzpL4Ezikbc3Nr21GmDWOIzMdGZo27T3OufuIe/z7CHsWeLcluO3kcGtrmuI1YZkSpqNirJ2G+VwzCu886dybqTpiXo6zNoyWT3x5w4Y3YE/boFCuIZHUlx2Qr8+AsRndpoUbKyclo0BMhTRCiYSCPjMNYk57NZifPTMciQ2+8ug15YEHwIU5KyWFcQunTtItuPH/2u3CwW57bhtutvfaNn0SbBajd/7vrpASjmx4zvPuFtPz+02XW+eB6fLMoXpTpOV+pO1qkOSoQhYrkbZpzIjidG2n8M49GpmZ8EtOBzAlG9FOj4x9Y6TlFjRcGzKcO0+ZDzMWJukatZmzdIPpskbClB8N4MfC3XWTQ45pAInpn4436hPTcM5Z91GEf999BhvzeWLT7K7GK9HUHLsaI5xpHdJR3RiJnYMQfdqEBWveyShesz6QtGXbddgLsznDLYF6/hOOqU0sugZ5nBOOROckywmfcDjcHm6O/czmxMdNQw6n5MbMpmNgGuXkudmVWXK0OfZmbCZMR3WHsseN63F9m4c/EMJZ71nt5AduaRs6YC9R+iipbJzXm7b2ZpV5VyG/FYh4ZbKzAku2Lc52SrEZf0xhrv7A+9+/h7GPNVNSCsRUDi7S5BSIsfdmmiKxW3oLU6z+bNNbTt5EaLNj73Fkft1xY6Jy9O7MDeA4ZT3aQt9Hb/TpbJ5mGiZO1mnwS00VMdOe9pRJx8AtY5NU75nRUFR4+DsZAdJOqysr/Yy1E5TncTMtlebpodQIRohNJyHXtSloCNamxcWJUXBM1NVD5RPBYS84Z92QfloDkDVQHkdkIFU3UFaZU3ndMYVTdYM0d+/26LZhSiTFOekq9EBT5OK3tQAAEABJREFUNPrHpL1rZ0Y4kcjG9V2nfTqASWp9C+sD384V2fTa0fCnK7PuwFu7raAv9gJMDfWoAxPGTIvhmOqhw064Nj7vfpKOmd407sYgTeEOSnEybilj22nuliXO4n0qiHixBsM8zjhIQu4wxxwGfSZuSPmJtFjvvgul0uky0+f7FDElR4lQjg92uubalzWn+WBtKD6u7LNpbmPkJNdNOkaKX7zFlJ27rsbN9SvcrhjeJ0yDmj2zIp3TG12+5W1tE7us/T6YUQnS/pFbAGcZFYQxV43eaaqXyETnm4bcHc9tZ6/VOX+M6Su3e9IuiVRjwcyHY456jXsBPxmmawcFdysWyX/ddZo8mLUOsEpOJSEf5Zj3/11X7zTp7941RdFA23Q19fNnJ+y5SOsJMPpVW0KW5BKDnmmqbpg47ZFZJ47HY8cde+fR/m3ncXD2wtw9DSNSFwpUnQvJDNNjQ35/YHsSqUbVCYD6SDh2c8T0TvoI1Ti6jNWRuAps2lxOZNl26oXH5HUjGMWQPAkFfFbXaMsdPGkXsf6btHTtWCzDsOuMqPORZ/6ScUB6whUVEWPPZZqao5ebh1ASCZmVsHYe1nnNdIb2WGQW3pMnFsvxmBZbkst4JFGXDOjaAWjao+Yur1FtLWkFEpo+fR9U8u1obF43xtiN22iosfCmTf/FFNPxjc2xo8KRDT0WfjHlUxMKVv0EZV0Ak9rax43zpE4GYEEv7Bfu6GxxyH3usi9J2ZmnyJTJWR/fxIjAjIxOE6L/hJtjPRYet+zoeAlzy2+6ZJ02ZbcJ/woF/VdlTo1Bwf0TMh5IhXUsrukgNHoH2x7eEAr6/tewcoI4R/Sgb3DsfT2ub2n5W2e9xI5vaWnpznOnIK72Vx6La/F+Ik5N1UDRZq0XsT0ZCoQG95eQxxyBYILNugb3StQsFnfVieNNjc0tf+kaQaTc+mNJKgQmdHwo9UMDfWDqBBZMf30PdTirMdJyM07TtgNnzJhaE/RfYnno524PsSSNoUfKu//jhilqptHc4bPZzUMoGH0/aY5ufyE+wJxDEdli8ZEYjZgRSU6D+nzSbUis9JGkETYGTEkrEC4vW4074lvEPNUYYzduo7XezKJfyO+vDQX8z5BFfyXhPZj44aEo79a2ttTifFK+kFncTVrdOzQCD+Cmw7pCp6vFXJftBccKS05j5slQEuZpmh6NpnkqSGw6B7JSi98mPBNdiKmxV9HoXZdrRNGZMlEinpgnRKleK+J7mPgU9vDLUCS/qglUfsQJO9jH0PTp+5hGD+lsYMsyU6cxNDD/6C0d8EqVt7ew/fFvisX+LmSnjSZxr1Qhjz+usOjVUMC3wLyL0h/Z+eKwTWlTbsKUGoHkiMcYHX0e+blfyr2bROhTJPS/OcI6zqlODRM5a3mOX5+OTFJpIuCasbZsb/s8rutZfTLR6ICmRU3apWiGTYHgwrh0ICYbXCH5fKZ7NjcTZiBpm7hGxkgZzB/vXxOsunJCRdkmsqQBN9Yd3ne37okRyskob6+NlDvfhdqTDbrIW0543KAzHHvmkYWdRUxC4zRl94njOqeqqPsnxN+HchDpSNzU7ZpuwwL3vbZNR6PxSGsMcFNXQO53xWu1mEYasbI+GGEeT6WOxMGI/wLCpG1s3h1hz3Ooy7vAc880zwGcYHRzMJTGz7ii7DWk+xXbtuei4dkfdVPHRCl+A0hiwFHDzS3nY63lQghKV9zMe4NtQ2L3Sa3ZXhxF+H5vuC7TOyBEWa8fo7yqg77zwRAKh+8Ds1aO25XhSPT/4VrI+lJqd6Y4NQIR4eQIotuvbzYhMl8PIPObVFHRvW5kHNTkJDBsCgQ5wLVBAzEQMaBtIGmbuANKvJ+RvWjwfuBlacUNciGL3IneUSWmX35sFrv7KbMv0VqcwOhBvuvYM4+N0ehdaDCijjvymjYKwajpMDRU6IHywxmP7jpRUkdMLzyxo73DL+g1Q+Gkzb0jUBnMZTUB/1NmmgP2HptZDEbjcwhGOudinSK1BuEERD5O8pIdNnly3PpznDlz//eibu7E6AZrQPxljJ7OQ7oHm0diIW9IRxWQ3+ctHG1ZYXck0GOXB3tEZt7b0/ni6K3wy6qc4d63je00BcLEPaZ4qgNVx8d3n7TBIl7NRJspbgcbI7G5L7e0vFZIYky8R3c42c98uqT7vHAbpvL2YubU9Bh7OTkaKVzC2A1pDVfR0SOrH4jJlk9cQD0W87K5mbgDSdvENTKG0xxCVBYK+B/Hhb2EicrRQ/o2bq5zzchg2PLBlFqQZ+HMuX53NmwRuspxYKY9J0+o6H5PhOnspF+2xfOkR/pu48aN5mWy8y3hD0AJPJLuizOmj9jlnj9Nnz59Cs6ybTZYXSfb23xQJNdDEaU16My8F1v0eH+ntJIvEsr4lyHn65C9xY7bs6DUb8iWkWJyS77k2Bw7zpbEsSISy8wbE5+OkUDaukNmmELPrYS10R0W12/aqDIU9F9usfVLMNwLeflZY3PsaKP83XF6swtJKg3IYbutbXpvcbL5x2Kxt5CHXY6fEGcdLTn+/T+OvphWKRdJ2jsuQMX/FI3EG8YYu3Er5TI5eW8L+FYz05HJc6F1TSPxSLLQ+5PpJ3fyYvKQY4f8rRUi1yOt1gLTI0TvbjKUwDdws78ebo71MiWRLvzlaLQJDctnKSHHIf4rbl80dv4J5d75brdMe3jTpv9CkZxDNpk30NPeZUDYiULWj3Hs02YUu8cuux/p75OMKHz++pYW84mL5Gkp7JoirQ+HI7Fqm+h8IkobGaBcX5vp82V5ZBsh+7B1eGVqWnCbws55KOg7kYkWJ89FWsZHYuYpQ2Qn6VL4TiTtqSv2eL5caGRTj6GAb5ErfCp/FsmpcEcWsS9gS35Ec2YlOjsFBB5lQUpagYQ3bnwdN8JpaCT2McbYjVup11H1AQfsS8zm8wvJoti9LyYmww3mziyEM3Pq3QWbJO2x2SxpxUnspY47YxRCHR1nY6H2DGauYOLr4ZezkTBfAsYiKqadECpja4zFHvTsbD8Yiih9NML8DVdQDxoEs3jtcuq0Ym2lMRyJzqLOb1R1OmKPfB1uRhOwFrztDPpOIKbU3DuVlfW20Fuw7KEIWBOo+p9QoPKTWWTHm5qjP0pw4mNQzmlvbnsszvtmdXk87skiL83JQ1ZaL972JMzXAZJhWHhJ0oIdOh13Qft2wNrnDflO+x4YM803120hgnb6/eadpXJXWJcy4kOxLpP1aUJX+JTVK2X1lPAMaA0mJazELFaJ5XdMZJfLy813k7ypwoqkvciVcs9iwSiMszj32WnShIruDxaKvMbeil6f9tqyY9etJNI91WXRRdKpCON2W3vWxt3JmGV79iDmHovvjv9Lr7769rjm2BdJCIutXa4iB5hRTtcZ43cGRjzTus4zD3ZjNLYAU23pi/hxr/sjhplxep4Ldz+aK7IrHA639wyU1WVQ6iWrZDgmKqCqcczchHg6d74YStl+5rFdK0GfxnXTlvJnyfrWfMrfstwNb8o5zWJLd4Mq1GTSMf6dnaO0J/r6fW1LgqJGpmMYnZbJE8d3jmwcxyxH8yFLYvkhRrY/c7yZOV0W8Q/Nl4Id/1zH6spKPzF9ySorS+/c5IowytxLToFUB3xnFloHIX9VzjdvC5UxEuGEJe2FKcuSYJ58JD//4fiPt2127AM5WmmNufywkIbSrM8I0WonXWRkP5ggCT3Q9MorruktJ0T6kYn9NYEZ3b37dG8yPVWb7HqX878z81Xm4eQH+lxh0qy7EvYlbgfcAJvc573bu+sGjU5FqLLSNc3XI3aqblA27uGbxUEEzVEW90wnJru7wYcnc8d7cci6QeQJ8Mg5ang5FmtBqqnHUJGH/Ew8nq43/iE112bxFx0vm+Uax+4pK0u7tpFuTgUOvil+XfHTGCafuiNJe98EARbjvu/xol9XfDJP4Fll1oNIN+b+GkKCO26FEu38eCMCQ85ulof/Eup88RIuPTfz7Sz2WveD1yOZ12HP0KPTBfdPyRTMfFU3jrn2vD1Zd2nC0ZabaoJ+cbuVgp0pkfapBPTie/TMk08BBX234SZzz+NSghlrDkTmfw8w12zmcnsUmS0Z38PR5WCmk4j445T8ye8aIy2pxiXplG/39rvXYhTyjjtIwhbz7ofbKaddyGu+kprzuvSI5XpsmXu8YIkb/6JcT2iZRJMv/om8Yey4MLZheis1923cejPg7ZrqIGKPdQFl/EI+X6gm6PszEXd+DJMIOpSS9QIrYVpptvlysLF3WPEyc3SZVDiXW0+rxWlPmFnk+YgrkJnOe9o0lsaN0TPH9N7Fxp7LgMVLjp8Iu76v5rh2H5ltd1rdHl02rKF8jIk/lTwVat26vS312RMoK7Pw3f04sdDJnW+UJ0M7O0910D+fWX7lOJgjLopJ5mg+qojyJK/7dpvPcDf8xp8ta7mJb+yOMddETcB3QRnZUVSGn8ROWz8zH6kU5rTvgTFj6pWta0IB/5+MUqpB58Z8aaEmUPmRUMC3gsu9L0N+Fdn0QxxH95ajdKiTHD7F5WyUR7++qtvYHOWaElMi4yMbnsENbW60ZC3gZvwwlMGv0DDVVM+YcQDK80NLJhgl83ncPHcnA3XtuIznhvz+73nF8wiLbcJ0+XQfWOjmTiXR7ebYzJDcK9ad5lxIHsC0kflURPcNbzzymPBbb20j5mudIJDx6vpY7FHnvLcjMx1d4/cZJZI1KLiEjAfKbTPb3d82Mo4wTLSvXea9d/r06cnvI8EpbTONKmTsbRzFptS3vMx5IaZDOu5B2hDRGVqYvm/qA3L3B/fDUE+3kkX/QCNchnDPdIYiICHjfxYasWuFeVHZjniyl88JTN2R68eccwTmCkWUoP/vPke554eCVZ8LBSqPRuN2B/x+G4lEUk8+MXN9daDqeLhn3Vi480VRkU3i2ZH3e3NC/P18aw0eD9UTfih/Qij+DTMyxamzwU3uck6Qr/FeGfc4lM4sMNyzOuj7Tk3A/zIapisA7XYnnDki3dNRhpN5wrjnhCmpQM1HD4Wox4gD8a8MBXzvoj5egrywlHtfh7xVMFOQr0vCkdYeX3zGmtCP4dfje2DM9EmGUiL2vsDvmbKV2PMcd/6vzG4kPB+dkNSLtCafY8mAc9EXl3EhdGCB3Jsrp/A3LykmL9psYUpNiZipGvRqlrjLwsTHsYdftsq9RrFcTELP2LzzQGK6Nz2cdTbmd5fZwic1RlqfN34TIq2P2kTni1Bng2Ke+xfr2VDQf5WzZmCUUw16aFzm+RtuyL1I5Nxwc+zLybwYIX0w1s5dq3AjJqcDhPg6RBWYwjeLz0edPnzgjBlpT/IYpScs5vMthPyd39jcYv6rpIdcxg0/odz7Uigw46NuTyOvjO1fMX5g8cumaHS5278Qe+dHDXmdE5bxg/3iMpZNbNEzqJdaYl4WjkQ/wUTAB9+uDf43CPEXErTrqJdeffVts0b8xKcAABAASURBVIBvWZQ2goG4k9GImrWcvCMRNFphpJVaD2LiAJP1G2bPY8y0F+6XyynjhzD3mRdSDyFKG/WY9AD0HASPJxJyfOZnPuCetkH+jMkTxj2EBn9/t0cwGJwUCvowauBjUD9v4Do8JpzlMzwUF3OvdndKmGZ6PPwHMHzLIjYPWxAW9z/cnpBL3PKZ+XCLrZ8L0S1NzbHO6wABmiKx622xv4Frrg2nqQ3hJ6PM5h7pVI7wQZhbm6ItqYc94OTeZHwk9jnkPTUN6/bMtENWQzga7fOTfJlySvncKvLMG+UxKP8k2FhiIxFcmGvRQz4bN8s2dx3hvF1s+3tooL5obvQt29sewgWf7M12hevAjfsVNI6pL7qiFetA7+pHCbYqzZNIuPDbcHNZTGQ+E/IaetBilBMxr2KSpxO8y3w63DT8XSL7djCNIzM1Ih20R5y3N+uWjPA2GkX03sVm5s/bZZ7NUGqvhswUQtD3BKavnkEet6Ox+AqmJ69xx3XskBGGMeXzMXufDQV8b8I8jYbtCYxMzJTDh9BYLhgfiX7didPX45YdO7+LNFKjLCc+6mazCB8Vbo6a6aK4bZMpewdRVwiR1yiemGUlKvYJBf2bPVK2AeXMfPTUaxHfUm7RO6GAv8c3w7okmQOSi5svEfzdnBiDPCVwLdwi29vMH0QljFvSiLwjQiYtVLk1f2fAtzUU9EVgnqgJ+p436RHxU3GKH1LII8mJuBxJTLt7MR1kZCCfT4YCvijO/8Po6IDvH6Q9/qFwc0uP3jzhZ9YewMZ8cWADTtM25POmXbZ8yCy6x8z7GST3uAOgjOZ9smVuN2NvirTcSTYdgvg9ZBp/cGnBxTgLitWsoYJd0rXHztwrjZHYXCywH4dyJEc5mYGE5PUuWYsy/cbauVXEBR405eGUsbH0lMiN3ne27JOwyfz5Uz1GERfFhSvdjaeZHkhYOz8kYp8nCTkxwTv2DTe3ZP2ia3Nz89bGaGzBjvb4vrgJzEtwl4nIZWLbZ4nEj+T2+D6NzbHP5vpPBYdjb8fkUy7Eh6Ixuds9jZIvHu/c+Tf0OkONkegH39m2Y5KQfTTCX4w7Hesv8igU3x0i9pfbEzITjcUv4Ze5JeyEfCwcidXAYGoh8VHwMu85/AQBH0H8X8B8h9sTlSjjlaahgHu/NsMcaZzH4EVi1woY4vht1FXArbjNd6gSHYkD4T/PthOf2d4eD5iX5Yx7uDm6XyOux1wG8q1wJJr8vHiuTDZGNrwYbo4dmojbn0CD9nHvu1t3b4zE/se8/+LE6RC+lTsSM8ORaGVb3J4KSOYhgwYS+jnMI2Lz9abu4X9Ec/OGfzjx8h3jzK/u2BX/pJCcDhlYxJY/kMhy5OEzSG9aY3Ps0+GNG1/PJ8NwQpp+kcQR4LMIph7X74fhdhYUR+qlPpTvFFvsk8Wms+2ORABcluSSa0ZliO/DNGM14nwFMhea8qIOzBvufkyluv6/JpeUTnfz6Dimb6ci3YOhmE4xspC/E2HMvx2+ry+yOiWOzn3RKhD0aBK4WDyDjb0RN21NCa2JmE+WdP6lZmwJRhFXoUH+ZyYTMxIJm7/cjMXuNfZM/8zzjRs3vhNujt0djsQuTZpoy03hyIY/vbyh5z+wZcYt5Nwq85xjwtlCN5hjIcY0emjAkms25v8vwui9Im8NMCaPl0Fp3tQUbf21u3HJkCtomJ/pcks0YvoOvH7UFf/ScLTlGjQw9w5WGU06RlZjpGWdSQPHm01dGXe3MU8KwX9VU7T1MXBvc/sNkl0wangKDdrT2dI3awQmnyYt8wDB+mjrfciP+cvgS3FcGo5G15i6N/59MaYsTej1Q4YZEdSHcQ0hD09GIpEe12ceubjHW/8MGaael6B+0tZ1uuLFkc5dyOeN5k36Lrd8B9tMMyLOLyF3mSmvqQNEQF8E+z5sppOBdF9ojEZ/bmQhf/fCmPWOeB/EjOqgRalAoDxsVJiTt0GvgMYSUyKDDmAIBZrFVRY5DT22RtPLHMKkVLQSUAIjTGDIGun+lmuolYeTL1UiDonBPU4eX3EOMU/B/HHBo4/BzYFKUwJKYLgIFJUCMVNLQznyyISqSiSTyMDOQ5WV78ei8GLMFWze0Z64ZWDSNHZRENBMKIE8BIpGgRjlYRr0PHkdEi+Tpkl7SISPUqEz/ZVfCQX9G2oCvhjMzebdg2qf73Aqsx4yow8srv7AzJGP0uKPxWKVuwttWQV8ysQdQe2jlkBRKBDTgJuGfKQom7RNHkYq/VJK17xLYVmenzPRdCiLKpgzmT2PWR5+mok/gLWPu5uaY+bxVdLf6CAgZCffAO8uTXvGebeP2sYWgaJQIKYBH2nsQ5OHkS7VEKTv8ezGRGk90u5U5BFMQX4T55jFwl630UFArEPcBfGQN9vXfd1B1D5GCBSFAhkjrEdFMV+OxVpE6CZ3YTDqeEvEPm+c+VoukT7i6IZTovZqv//CGn/VZaGA/1FmSlMYzHxdKOi7JxTwLakJVOb9LlaJFl+zXSABVSAFgtJg3QTCkehZcUp8RGz7QtumY8hbPi0cabnWPDffHUptpU5AmDGSlKdE5DK3IZFlJNSnj1COBAtNc+gJqAIZesajMoXm5ta/hqMtK5qi0UfDhf8nxqhkMRoLhXpdHnZeNM1zNC9sjsbya5kKI6AKpDBOGkoJKAEloAQyCKgCyQCip10E9KAElIAS6IWAKpBeAKm3ElACSkAJZCcwKhQI5mrNx+HqsxdRXZWAElACJUWgZDI7KhRIydDWjCoBJaAERhEBVSCjqDK1KEpACSiB4SSgCmQ4aWtaw0JAE1ECSmB4CKgCGR7OmooSUAJKYNQRUAUy6qpUC6QElIASGB4CPRXI8KSrqeQgsHbFoj+tXbnwwWzea1YuOBH+u9asrp+Szb8/bretXPy+tSsXyW2rFlT2J36xxFm7fNFJa1YufLNY8pMvH2tWLPiuYZ7dLNyQL26p+OEarkP5Nq9Zsegq1MsNOF9eKnnXfBZOQBVI4ayGJ6TIbUL02VtW1b8nM0EWazaRPDDngvp3Mv3G/Lkn0UhCV1OJ/FDHO0TomExDFp1aIkXIm00RPpIS1hHM9AoTTyz38Iq8EdSzJAmoAimyapvgabsTN9zOMmo7xZ01o1CE5Riy5Ga3e6Z93arFHzU93DUrFi5at3LhF/9QX+/NDNPfc8jef82KxWevWb7owttWL/pwb3Lurq8vX7Ni0WduvLF+wppVi04xeVq7YvGRvcVz/G9ftfjQdSsXXYQe7Bcct1xHK5F4y2PRX3L5O+53332iZ+2qBcesXbFwPuTOXbd84cdoBH5MFJ9Tt/TRDPNo7QUNvZbBjECR9/8x9bBm+YJZvWX/jqsXTb19+cLDwH/m2hWL5q3FaO325XUTe4tn/G9ffvGMNSsX1cJcYurQXIfGPZ9ZB6YVVH66Zdk+EtmDme/b953y/+SL4/itG8Lr10lDj4NHQBXI4LEcFEknzV29U0juErG+6RbolV2ns9AbtXOXPeJ2d9vXrly0WMR+hoi/SkSH2ET3btyt/T7YB7zdtnzBp0VkPZN8E73kmZZNT65dseiCfILbJm6bwkyPVGzd9Wuy5XpiPptYnjQNUb54yUZ+xcJHbdv+NVj4MbK4GWk9XF9fn/N6tal8VkLonnxyjd+OV32/Jdv6FREfzMInCJQOGuO5VCI/1PHRbO/6NxOfySwfJ7Yeh5K9NF/2d9l0tG3xLxDmOWI6CGZhwip/dd3KhQG45dwg96iElWhmovksMgPK4GqvtL9896oLxueMBA9huq2d2+9OsDxIzKfgurlv46Rd18Mr77Z2CK/fvAmrZ78J5Lwh+y1RIw6cgMjNEHL4bVifwLFzE/4WLMYdhxyb0MkitGhOXcPRMF+1SGajkfmCaZBzxCjIWQTNAFs3oCH4ZW3d0iPmzFt6BjMfDWVwxU9XL9q3VyHMmyZuq9gb8d4PhXAXFMI5+eJsf813OvwPETv+wdp5DWdOjNshjL4OPWBy+0lw7/e25qqL/Yh8iCUyC+X4BswRJHyjUSRwH+ZNJqJX/5dMs3bVwjPyZkToa6iOh2rnLT2stq7hBCI+Bw37OOr9t79lWbMRb/bGbeWHEMlLInxhvmg20gKbxxAnhLRO99gdB4rQ1B0y/uP54nX6yd4JrtjHxBXh70DOHDMi7fTLsR+i6zdHauo8CARGlQIZBB5FIWJO3bLn0ViH0dtPNiZrV11UI0QHWtJxQ74M1tYt/cDU8m2r165e+AkzdSTEmGZiD71Vk7fHmE+m8bvtqvn7MpOfmZ81co2xbdmdiHfFhY6i3n7CN59UX99ugqEheRY92j2MPZdhYjPN9fic+ctfN2FOWnDlu3PmNew9Z+7SO815f82c+ZdHa+sa3jMuYa83I6o1qxZ8DkpwGuTtBjO8m3CCiZ7MNFBoG/NlBIo0Cv/PYET2EKakFgnZf5xd17AQbvk3kTdnz73ilyYQRnI26uEO2PPW3Zy6pefMnrf02HUrFxxs6lys8mOQ3ziuzUmIm3dj4nvOnFv/XxPIy/Gnickb340mm/NcpnaIrt9c6an7wAmoAhk4wyGRgBvwFhKqJfzE9pzFRL857cIVb+I057Zu1YJz32zf7V+SoJsw8vg64reZwFu37UB0Y+ufKSsr28/ERMPxLTQE9Y4RojDbdu+yrXj3/Dcjd4JJDiMwhxGh3YV5Sw7vfjuvqa8fh4bwuh1l1r+gDJeSbX1OiLegUe69DP1ONUdEpjb0zhdlMY/niJF0nlq27TqL+VSMIHYy8RKL+EWMYpYlPfPuOKmMnSCYutsiJHs659mO61YuOgomKmQ9iOvpXJtkb2GKYyTD2cK73SD7beccmjL5L5Vx2WY5btmOQ3X9ZktL3QaHQN4KHZwkVEp/CMSt8nW4S/fFNNbHcfwGesppfyObKXPd8kUHiVjXEFPtnLqGmlpM/eBmfzYzXH/OE/H2TSaex7LOnTNv6Scc42FZ5PFYvzd+g2nQWL1CJH63TPS2r4D5itutz/ZJu86G3G9644kAGB0+p27p+Rjlbe6znBGM8Eb7xIM8HR3P19Y1nCie8r3IkrNxfVy0rpf1DCjJtKlGSygIJdqcryjoMNyD6+7B2nlLp9XOa/jyRG77CXjlGM3mk9S731Bev72nriH6S0AVSH/JDXG8ruH//RbZV0ERJDZurXgoX5KWx95h/C2b3jDHP9TXezFNkZzakLIJZcatv8ZMJaFH+SdMW62+e9lFu2OEwGuXL5yDRevfWQku76/cXPHYpjuY+IjbVy38lAlz++qLq3E+n8n6Nw3gBx470GhKx84JSTlQzu8TotlM5O1N7NqVi5auW7X4o72FK9Qf6XoxGvpMNvPwj8+ryCUH+T817vHetGZ1/RTzODdYvYu62RWPJ/6VK45xZ+K9MO01z9hvvXL+flAOZ4rwGnOex+wk4tSod4eMq8c5S0IGdD1Rlt9QXr9ZklOnQSJIFaDNAAAFM0lEQVRgDZIcFTMUBCz7ViL+BBGtNfPWOObcvjV3WQyNwlKb+SFMafzllUm7XmC2r0WPe2cZdfhyRizQgxOeOeiNTtxe5tm8btXCjWJxAy6er32z7gqMFgoUUmCw2Rc2PC02zcfs2GNrVy4K2wn7BZTjh7V1V/yxQBFZg+1dvnUdGP2dJu1qNIxY7F+gDJcQ8f5319eXU/7fQttOHJo/SOG+TDSBmR7JZv61c/x7c0maMK5iMZSPxYn2N6B8IjbxXSjD98+46KqtueIYd5T7XYxCvrx25cJmj8cTQafkN3Pqrsi7poZ0zoOpW7ti4VNrVi58gYTaYf4IOYP+0ulQX7+GgZrBJ4Brb/CFqsQ+E8gaoXbuskdq5y1lTBktyBogw3FOXcPiciqvtti+NM4VR86et+yu2nkNE7B4+lxG0NTp6fOueK0WaZw+d1lryjGLpXb+5S218xo+7GX7g7bFJ0x8X3T/2fMa8o6KzJpNLWTXzr2y0RFZO6/hx7V1DdXOea7jnAuXLp8wvnwPNJBnesvL90Kcy3KFNe61Fy69ew4W2o09l/nC967ZBUZHeyzPF3HhXzxxW8UnUYYba+ct3cNZ5M8VV8Q+hywruSicK0yh7nPqll2PNDmXgTLIOa120jn12+bULf2c2B0HWJb9XfLYVaYMvabN1D59a8WnMYr8zoS4vT9Yfbu3OHPqGu6fyDunWRYt9LJ8DXVwSW3d0k/BPe+aSy3qtxb17Mg39V+L68BcD45btiPkLu7r9ZtNjroNHwHcR8OXmKY09AROqav/9+y5yx47c279oDR2mTk2PcXTL1j695NOuieR6TfY56axhIJ76tTv1Q/qgvppF1zeNHve0j/0pjSc8ohgZYn52IkV5XkVphN+OI5mWtHU85wLlm0sNL2j6uvjp1+47PfmqbZC45j3kk6b2/CkqfdC4wwk3ClDfP0OJG8atycBq6eTuigBJeAmgGkmQY/9WKPQ3O6lYrfIfpOJBuWBilIpc5/yqYH7TUAVSL/RaUQlUBoEzEildl7Dl0ojt5rLUiKgCqSUakvzqgSUgBIoIgKqQIqoMkozK5prJaAExioBVSBjtea13EpACSiBARJQBTJAgBpdCSgBJTBSBEY6XVUgI10Dmr4SUAJKoEQJqAIp0YrTbCsBJaAERpqAKpCRrgFNf+QIaMpKQAkMiIAqkAHh08hKQAkogbFLQBXI2K17LbkSUAJKYEAEBqBABpSuRlYCSkAJKIESJ6AKpMQrULOvBJSAEhgpAqpARoq8pqsEBkBAoyqBYiCgCqQYakHzoASUgBIoQQKqQEqw0jTLSkAJKIFiIDA2FUgxkNc8KAEloARKnIAqkBKvQM2+ElACSmCkCKgCGSnymq4SGJsEtNSjiIAqkFFUmVoUJaAElMBwElAFMpy0NS0loASUwCgioAqkxCpTs6sElIASKBYCqkCKpSY0H0pACSiBEiOgCqTEKkyzqwSUwEgR0HQzCagCySSi50pACSgBJVAQAVUgBWHSQEpACSgBJZBJQBVIJhE9HyoCKlcJKIFRRkAVyCirUC2OElACSmC4CKgCGS7Smo4SUAJKYKQIDFG6qkCGCKyKVQJKQAmMdgKqQEZ7DWv5lIASUAJDREAVyBCBVbGjiYCWRQkogWwEVIFko6JuSkAJKAEl0CsBVSC9ItIASkAJKAElkI3AcCiQbOmqmxJQAkpACZQ4AVUgJV6Bmn0loASUwEgRUAUyUuQ1XSUwHAQ0DSUwhARUgQwhXBWtBJSAEhjNBP4PAAD//0LkcAcAAAAGSURBVAMAkfNmbQS48eIAAAAASUVORK5CYII="/>
+</div>
+<nav class="hidden md:flex gap-12">
+<a class="font-['Literata'] text-[12px] font-semibold uppercase tracking-[0.2em] text-[#5C4A3D] hover:text-[#2B2725] transition-colors duration-300" href="#">Exhibitions</a>
+<a class="font-['Literata'] text-[12px] font-semibold uppercase tracking-[0.2em] text-[#5C4A3D] hover:text-[#2B2725] transition-colors duration-300" href="#">Artists</a>
+<a class="font-['Literata'] text-[12px] font-semibold uppercase tracking-[0.2em] text-[#2B2725] border-b border-[#2B2725] pb-1" href="#">Open Call</a>
+<a class="font-['Literata'] text-[12px] font-semibold uppercase tracking-[0.2em] text-[#5C4A3D] hover:text-[#2B2725] transition-colors duration-300" href="#">Courses</a>
+<a class="font-['Literata'] text-[12px] font-semibold uppercase tracking-[0.2em] text-[#5C4A3D] hover:text-[#2B2725] transition-colors duration-300" href="#">About</a>
+</nav>
+<div class="flex items-center">
+<button class="material-symbols-outlined text-[#2B2725] p-2" data-icon="menu">menu</button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section: Featured Open Call -->
+<section class="relative w-full px-8 md:px-20 py-16 md:py-32 flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-5/12 flex flex-col gap-8 order-2 md:order-1">
+<div class="flex flex-col gap-2">
+<span class="font-['Literata'] text-[12px] font-semibold text-[#5C4A3D] uppercase tracking-[0.3em]">Call for Submissions</span>
+<h1 class="font-['EB_Garamond'] text-[42px] md:text-[64px] text-[#2B2725] leading-[1.1] font-normal">Open Call - Printmaking Vol.2</h1>
+</div>
+<p class="font-['Literata'] text-[18px] leading-relaxed text-[#5C4A3D] max-w-md">
+                Exploring the intersection of traditional woodcut techniques and contemporary lithography. Selected artists will be featured in our Spring 2025 archival showcase in Valencia.
+            </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-[#5C4A3D] text-[#F2EFE8] px-10 py-5 font-['Literata'] text-[12px] font-semibold uppercase tracking-[0.2em] hover:bg-[#2B2725] transition-all duration-300">
+                    Apply to Open Call
+                </button>
+<button class="border border-[#5C4A3D] text-[#5C4A3D] px-10 py-5 font-['Literata'] text-[12px] font-semibold uppercase tracking-[0.2em] hover:bg-[#5C4A3D] hover:text-[#F2EFE8] transition-all duration-300">
+                    Current Exhibition
+                </button>
+</div>
+</div>
+<div class="w-full md:w-7/12 order-1 md:order-2">
+<div class="passe-partout relative aspect-[4/5] md:aspect-[16/10] overflow-hidden group border border-[#5C4A3D]/10">
+<div class="w-full h-full border border-[#5C4A3D]/20 overflow-hidden">
+<img class="w-full h-full object-cover sepia-tint grayscale brightness-90 group-hover:scale-105 transition-transform duration-1000" data-alt="A macro black and white photograph of a traditional woodblock printmaking process." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAolx3BxYcDs0NXPKKt111gwuSbdK9J7IwwYMcCXdcD2GYptMhJAMhhUmy99pky6oLVj6vwdhUA1fdaH8wTUo8UuvhLvy-0bKVZ40E4U0q4R2FZh7GewbdF_lroQ02YHoe-Xrya2p2Vpl5BYExpyA6wqO6XWJ5--rBOfI67LT5HZpedXp0QPgO41G6xTv6MDqcWmZK6Nmjm4yNYZFSL9SeD0fudMzJex329mnWzouj6411aaGJc2NX5HBIaW_KnAxnHSoA33SJMuefi"/>
+</div>
+<!-- Metadata Label -->
+<div class="absolute bottom-12 right-12 bg-[#F2EFE8]/95 backdrop-blur-sm p-6 border border-[#5C4A3D]/20 max-w-xs hidden md:block">
+<span class="font-['Literata'] text-[10px] font-bold text-[#5C4A3D] block mb-2 uppercase tracking-widest">IMAGE REF. 0042-P</span>
+<p class="font-['EB_Garamond'] text-[18px] text-[#2B2725] leading-tight italic">"The tactile resistance of the block defines the artist's patience."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Divider Section -->
+<div class="px-8 md:px-20">
+<div class="divider-short"></div>
+</div>
+<!-- Recent Exhibitions Section -->
+<section class="w-full px-8 md:px-20 py-24">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="font-['Literata'] text-[12px] font-semibold text-[#5C4A3D] uppercase tracking-[0.3em]">Archive</span>
+<h2 class="font-['EB_Garamond'] text-[32px] md:text-[48px] text-[#2B2725]">Recent Exhibitions</h2>
+</div>
+<a class="font-['Literata'] text-[12px] font-semibold text-[#5C4A3D] uppercase border-b border-[#5C4A3D]/30 hover:text-[#2B2725] hover:border-[#2B2725] transition-all pb-1 hidden md:block" href="#">View All Archives</a>
+</div>
+<!-- Preview Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Card 1 -->
+<div class="art-card group cursor-pointer">
+<div class="passe-partout border border-[#5C4A3D]/10 mb-6">
+<div class="aspect-[3/4] overflow-hidden border border-[#5C4A3D]/10">
+<img class="w-full h-full object-cover sepia-tint transition-transform duration-700 group-hover:scale-110" data-alt="Minimalist contemporary painting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlG9o4TYrNSjzJy5r8xTgovHb5cUx342Z5VZHHLX4uK7vviQqekpUM2bWdXhD5cngCZeMVAt_5aOFIhRHFvUmtozc0pmqEcQlduAGzO2x379RCMAvC0lyo_oEnEwN1R9B_WP85oVTQ0nEHpcegwQ7Pq-s5eA75nftz74YEp1Rl1FbSg5ceCVb3CXSXIkPCi1XOro4104jhWbWO1JlfUpSpaRtjG-mwsN9aGpFmCweYjCx5SVMJIRLPVHc0fVvf2tjUKOEknOqFjIal"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-['EB_Garamond'] text-[24px] text-[#2B2725]">Ephemeral Gestures</h3>
+<div class="flex justify-between items-center">
+<span class="font-['Literata'] text-[12px] text-[#5C4A3D] uppercase tracking-wider">Jan — Mar 2024</span>
+<span class="material-symbols-outlined text-[#5C4A3D] text-[16px]" data-icon="north_east">north_east</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="art-card group cursor-pointer md:mt-12">
+<div class="passe-partout border border-[#5C4A3D]/10 mb-6">
+<div class="aspect-[3/4] overflow-hidden border border-[#5C4A3D]/10">
+<img class="w-full h-full object-cover sepia-tint transition-transform duration-700 group-hover:scale-110" data-alt="Botanical studies" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbJL24v3vAVImer95KSm7DLbQsPocNDnkwx-W1lF5z4kTZ87gq81r9xhf9WOpoT5RcUEMQ8mLH8dpV_K02ocSL_TYEtJA72-uw1WQgbKILNpKWcsMDS5eGjWELHgRy1oZoCbfm3TU5MRTYEc8QlYkYZX4qgLshxWImWnQKw0dIATdIl27Ad5vNDN0io1BQ4gCGqBT4A6JDeumeJsOSWJSFyUfie30QqPKrhz2EIzFYaVYAg4uxrWnAmjCeGxQNvzCdMQFDy69pmTEo"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-['EB_Garamond'] text-[24px] text-[#2B2725]">Botanical Silence</h3>
+<div class="flex justify-between items-center">
+<span class="font-['Literata'] text-[12px] text-[#5C4A3D] uppercase tracking-wider">Oct — Dec 2023</span>
+<span class="material-symbols-outlined text-[#5C4A3D] text-[16px]" data-icon="north_east">north_east</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="art-card group cursor-pointer">
+<div class="passe-partout border border-[#5C4A3D]/10 mb-6">
+<div class="aspect-[3/4] overflow-hidden border border-[#5C4A3D]/10">
+<img class="w-full h-full object-cover sepia-tint transition-transform duration-700 group-hover:scale-110" data-alt="Nocturnal Voids" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ7TBC6GcqWu5P9db7FM9JejCzH6Q1TcJtJ4MDG0NnryYDXyazOi9MAOHAfQmrQ-evwJUHBjNFiAqi7XYXe6rhAIGYzanE_Dy7YtxuJxu8BD0mDib-IgKyavyqq9XPEYWwsLqdTlUQ48QPCQebe9YFqaTyWCoQ2BjiHnrvAPSVOrzYOEX8mGRl1NLqGmTN-rBwQTjqFM9mo_xOub12_FkJXKHbbXTvXWRya6A7meNqngUg7Am0M3JdRo-zJZRcFwdfxSZyAOv_JVB5"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-['EB_Garamond'] text-[24px] text-[#2B2725]">Nocturnal Voids</h3>
+<div class="flex justify-between items-center">
+<span class="font-['Literata'] text-[12px] text-[#5C4A3D] uppercase tracking-wider">Aug — Sep 2023</span>
+<span class="material-symbols-outlined text-[#5C4A3D] text-[16px]" data-icon="north_east">north_east</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Footer Callout -->
+<section class="bg-[#EBE7DF] py-24 px-8 md:px-20 border-y border-[#5C4A3D]/10">
+<div class="max-w-4xl mx-auto text-center flex flex-col items-center gap-8">
+<span class="font-['Literata'] text-[12px] font-semibold text-[#5C4A3D] uppercase tracking-[0.4em]">Correspondence</span>
+<h2 class="font-['EB_Garamond'] text-[32px] md:text-[48px] text-[#2B2725]">Join the archival circle.</h2>
+<p class="font-['Literata'] text-[16px] text-[#5C4A3D] max-w-lg">
+                Receive invitations to private viewings and early access to open calls twice per lunar cycle.
+            </p>
+<form class="w-full max-w-md flex flex-col md:flex-row gap-4 mt-4">
+<input class="flex-grow bg-transparent border-b border-[#2B2725]/40 text-[#2B2725] font-['Literata'] focus:ring-0 focus:border-[#5C4A3D] transition-all outline-none py-3 px-0 placeholder:text-[#5C4A3D]/50" placeholder="Email Address" type="email"/>
+<button class="font-['Literata'] text-[12px] font-bold uppercase tracking-widest bg-[#5C4A3D] text-[#F2EFE8] px-10 py-4 hover:bg-[#2B2725] transition-all" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#F2EFE8] border-t border-[#5C4A3D]/10 flex flex-col md:flex-row justify-between items-center px-8 md:px-20 py-12 gap-8 mt-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-['EB_Garamond'] text-[24px] text-[#2B2725]">abyss artspace</span>
+<p class="font-['Literata'] text-[11px] font-semibold uppercase tracking-[0.2em] text-[#5C4A3D]">© abyss artspace. Valencia, ES.</p>
+</div>
+<nav class="flex gap-10">
+<a class="font-['Literata'] text-[11px] font-semibold uppercase tracking-widest text-[#5C4A3D] hover:text-[#2B2725] transition-colors" href="#">Instagram</a>
+<a class="font-['Literata'] text-[11px] font-semibold uppercase tracking-widest text-[#5C4A3D] hover:text-[#2B2725] transition-colors" href="#">Contact</a>
+<a class="font-['Literata'] text-[11px] font-semibold uppercase tracking-widest text-[#5C4A3D] hover:text-[#2B2725] transition-colors" href="#">Privacy</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="w-2 h-2 bg-[#5C4A3D] rounded-full animate-pulse"></div>
+<span class="font-['Literata'] text-[11px] font-semibold uppercase tracking-[0.15em] text-[#5C4A3D]">Status: Open until 20:00</span>
+</div>
+</footer>
+<script>
+    // Micro-interaction for custom cursor
+    const cursor = document.getElementById('cursor');
+    document.addEventListener('mousemove', (e) => {
+        cursor.style.left = e.clientX + 'px';
+        cursor.style.top = e.clientY + 'px';
+    });
+
+    document.querySelectorAll('a, button, .art-card').forEach(el => {
+        el.addEventListener('mouseenter', () => {
+            cursor.style.transform = 'scale(2.5)';
+            cursor.style.backgroundColor = 'rgba(92, 74, 61, 0.08)';
+        });
+        el.addEventListener('mouseleave', () => {
+            cursor.style.transform = 'scale(1)';
+            cursor.style.backgroundColor = 'transparent';
+        });
+    });
+
+    // Simple Fade-in Observer
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('opacity-100', 'translate-y-0');
+                entry.target.classList.remove('opacity-0', 'translate-y-10');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.art-card, section h2, section p, .divider-short').forEach(el => {
+        el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+        observer.observe(el);
+    });
+</script>
+</body></html>
+
+<!-- Artist Profile — abyss artspace (Refined) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artist Detail | abyss artspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Literata:ital,wght@0,200..900;1,200..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #F2EFE8;
+            background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+            -webkit-font-smoothing: antialiased;
+        }
+        .passe-partout {
+            background-color: #D8D0C4;
+            padding: 40px;
+            transition: padding 0.5s ease;
+        }
+        .ink-line {
+            background-color: #9f8c79;
+            height: 1px;
+            width: 90%;
+        }
+        .artist-portrait-mask {
+            background-color: #D8D0C4;
+            padding: 24px;
+            clip-path: inset(0 0 0 0);
+            transition: clip-path 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .custom-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: #F2EFE8;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #9f8c79;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#2B2725",
+                        "secondary-container": "#f5dbc9",
+                        "secondary-fixed": "#f8decc",
+                        "primary-fixed": "#e9e1dd",
+                        "on-tertiary-container": "#9f8c79",
+                        "on-primary": "#ffffff",
+                        "surface": "#F2EFE8",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#F2EFE8",
+                        "secondary": "#5C4A3D",
+                        "primary-container": "#2B2725",
+                        "surface-container-highest": "#D8D0C4",
+                        "on-secondary-fixed-variant": "#554337",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#d0c4be",
+                        "background": "#F2EFE8",
+                        "tertiary-container": "#322618",
+                        "on-secondary-container": "#725f51",
+                        "tertiary-fixed": "#f5dfc9",
+                        "outline": "#7f7570",
+                        "secondary-fixed-dim": "#dbc2b1",
+                        "inverse-on-surface": "#f4f0ef",
+                        "on-background": "#2B2725",
+                        "on-primary-fixed": "#1e1b19",
+                        "surface-container-low": "#ece7e1",
+                        "on-surface-variant": "#4d4541",
+                        "inverse-surface": "#313030",
+                        "on-primary-container": "#948e8b",
+                        "primary-fixed-dim": "#cdc5c2",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#cdc5c2",
+                        "surface-tint": "#635d5b",
+                        "surface-variant": "#D8D0C4",
+                        "tertiary": "#1c1206",
+                        "on-tertiary-fixed": "#25190c",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#26190e",
+                        "surface-container-high": "#ece7e6",
+                        "on-tertiary-fixed-variant": "#534434",
+                        "surface-container": "#f1edec",
+                        "on-primary-fixed-variant": "#4b4643",
+                        "surface-dim": "#ddd9d8",
+                        "on-error": "#ffffff",
+                        "on-surface": "#2B2725",
+                        "tertiary-fixed-dim": "#d8c3ae",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "sepia-caption": "#8B7E6F"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "passe-partout-sm": "16px",
+                        "passe-partout-lg": "48px",
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "80px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["EB Garamond"],
+                        "body-md": ["Literata"],
+                        "headline-lg": ["EB Garamond"],
+                        "label-sm": ["Literata"],
+                        "headline-md": ["EB Garamond"],
+                        "body-lg": ["Literata"],
+                        "display-lg": ["EB Garamond"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "body-lg": ["22px", {"lineHeight": "36px", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="flex flex-col min-h-screen text-primary">
+<!-- TopNavBar -->
+<header class="bg-surface border-b border-on-tertiary-container/30 flex justify-between items-center w-full px-margin-desktop py-6 max-w-full sticky top-0 z-50">
+<div class="font-headline-md text-headline-md font-medium text-primary">
+            abyss artspace
+        </div>
+<nav class="hidden md:flex gap-10">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Exhibitions</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-primary border-b border-primary pb-1 transition-colors duration-300" href="#">Artists</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Open Call</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Courses</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary">menu</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center">
+<!-- Hero Section: Portrait & Title -->
+<section class="w-full px-margin-desktop py-12 md:py-20 flex flex-col md:flex-row items-center md:items-end gap-16 overflow-hidden">
+<div class="w-full md:w-1/2 artist-portrait-mask relative">
+<img class="w-full aspect-[4/5] object-cover filter grayscale-[30%]" data-alt="A moody, high-contrast portrait of a male artist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-TXvsh1zglyWR3wxM__Wc-bAzfWLb04YyaPW1jkv0rA1Aj9xAtgyENBOQHVAwtGMWz58GZ-Ki_jTgvy9DOEmT15ud8AMO-nzpTftsNSGJjT_RW_p3VNetznOIqyyIrmVKFOPFbChCDB07sTA6u9cxLmDrzHxg0XMW2cvYDcupg6X54uHWdSN6oywG7syaCdxdTyq2AHDmM5v6XNeM9DKeWdl2gVIlRe4FiGvXwIDJoaTaEJr186ebQ3HwHQluS7DF_Do9LldTqQ-7"/>
+</div>
+<div class="w-full md:w-1/2 flex flex-col pb-10">
+<h1 class="font-display-lg text-display-lg text-primary mb-2">Emanuel Gravina</h1>
+<p class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-[0.2em]">Argentina · 1985</p>
+<div class="ink-line my-12 opacity-40"></div>
+<div class="max-w-md">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Based between Valencia and Buenos Aires, Gravina’s work investigates the intersection of botanical structures and brutalist architectural forms. Through a meticulous layering of ink and salvaged textiles, he explores themes of urban decay and the resilient geometry of the natural world.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-8 opacity-80 border-l-2 border-on-tertiary-container/30 pl-6">
+                        "I see the canvas as an archaeological site where history is both buried and unearthed through texture."
+                    </p>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="w-full px-margin-desktop py-12 bg-surface-container-low">
+<div class="flex justify-between items-baseline mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">Selected Works</h2>
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-wider">Collection 2020 — 2024</span>
+</div>
+<!-- Bento Grid Gallery -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+<!-- Art Card 1 -->
+<div class="md:col-span-7 group">
+<div class="passe-partout flex items-center justify-center border border-on-tertiary-container/10">
+<img class="w-full h-[500px] object-contain shadow-sm group-hover:scale-[1.01] transition-transform duration-700" data-alt="Abstract artwork" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdl2uJInX7IIfuDerMN0pje2sHe6MVN_bPsVnXx6laGYgyFEhJ5Y1bZsEz9O_hsY8BnVPPeYEXgM9F6ZI6jT7_ybf0BoRZMvPeWy_PUyVbgjWCF_-Gybt9bEG3rRvx9HFKjPgyuSEw9H7t_-nR7kjkERPPbUPYbHSzqHtoicST2Yr6vVN7JmGVvy-afBItLMCuSmqOoNX1PkMxuHY_gbRmwoPv4m4azq4YqYsHbdGO4iJkAFE0vMcEEaZWZN44h6pqNTSM3q2AjyKJ"/>
+</div>
+<div class="mt-6 flex flex-col">
+<span class="font-body-md text-body-md text-primary italic">Vestiges of Green</span>
+<span class="font-label-sm text-label-sm text-sepia-caption uppercase tracking-[0.15em] mt-1">Ink and charcoal on archival paper, 2023</span>
+</div>
+</div>
+<!-- Art Card 2 -->
+<div class="md:col-span-5 group md:mt-24">
+<div class="passe-partout flex items-center justify-center border border-on-tertiary-container/10">
+<img class="w-full h-[400px] object-contain group-hover:scale-[1.01] transition-transform duration-700" data-alt="Minimalist fern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNYy5z1g487Js3eVT_11R0JXAKn0JNVSAjpi9GDXUUfjRQOXdITZToJe0Gi_Cmjd76MedB688bqSyCprqYC96xVsEFj-koKqV2Ngx2_1cdVgvqGEOAUmRg4PBE2oz9nquILl2E964hey023sPqzAwuNp2a-XA4pDilWaIxchFvuzEB5uhN5WAnPzXpaCeg1JJrMBXt9Qv7dPY6VKTkLCaucSQQLPR9rZUw7jKnBOkDnfkwbkKw4Ow-xZhGaLm_3Gs-yBmTNy6KOTXs"/>
+</div>
+<div class="mt-6 flex flex-col">
+<span class="font-body-md text-body-md text-primary italic">Symmetry in Decay</span>
+<span class="font-label-sm text-label-sm text-sepia-caption uppercase tracking-[0.15em] mt-1">Monotype on textile, 2022</span>
+</div>
+</div>
+<!-- Art Card 3 -->
+<div class="md:col-span-4 group">
+<div class="passe-partout flex items-center justify-center border border-on-tertiary-container/10">
+<img class="w-full h-[300px] object-contain group-hover:scale-[1.01] transition-transform duration-700" data-alt="Abstract studies" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLqlnllkkqViQqH_y9VrSRxnMMNbjchp3mvWoZL8F4-f2PbI_KWxM-esevbEJU9Ksvxl-3FP0LOOm1utokSPsmYlIB1wiUR26bwrlSi2xEsuUfF2wdVstZnKWVacH9d7VxxeoTm0GZ0tQwpv65p1XMfnKmdBvx0O177Zp4x4zOP6qk8MAiCByEa4mJNcfu66RMTGF_lcfkg_b2vnKdXC2GLnorUrjGgfq3mU8MeN43MIjvmbkT0G3eNpEQKCW80AI6r5jq9Kqg4gdo"/>
+</div>
+<div class="mt-6 flex flex-col">
+<span class="font-body-md text-body-md text-primary italic">Structure Study #04</span>
+<span class="font-label-sm text-label-sm text-sepia-caption uppercase tracking-[0.15em] mt-1">Mixed media, 2024</span>
+</div>
+</div>
+<!-- Art Card 4 -->
+<div class="md:col-span-8 group -mt-12">
+<div class="passe-partout flex items-center justify-center border border-on-tertiary-container/10">
+<img class="w-full h-[550px] object-cover group-hover:scale-[1.01] transition-transform duration-700" data-alt="Large scale painting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ2WNcIa2__x8HojuxZFH9WpHsBd8O7Um8peJpeJg-BaQW-GxdQ6VVsOBLE8-ixmUinfqjQgyOPNqyE3P1UD1THXbh4XPO8vbxTbf9XFdEb628p9UXfDjw4RH86UeCONUORmwklSUhR58-iFmIRfXCNmMlonDbXqSd6Rxekm-ZebZtUdZDG2Znakp6qFtNpqq3Ya18RdMZKw6LHYxoehjaibiIbY2PZQyLEb1CIMaXnVTYjnDH7lMstR4XUN0p-3KAByBtSIVieuOF"/>
+</div>
+<div class="mt-6 flex flex-col">
+<span class="font-body-md text-body-md text-primary italic">Urban Silence</span>
+<span class="font-label-sm text-label-sm text-sepia-caption uppercase tracking-[0.15em] mt-1">Oil and soot on raw linen, 2021</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Exhibitions List -->
+<section class="w-full px-margin-desktop py-20 bg-surface">
+<div class="max-w-4xl">
+<h3 class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-[0.3em] mb-12">Selected Exhibitions</h3>
+<ul class="space-y-0">
+<li class="group py-8 border-b border-on-tertiary-container/30 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary">Tectonic Echoes</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Solo Exhibition · abyss artspace, Valencia</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container mt-2 md:mt-0">2024</span>
+</li>
+<li class="group py-8 border-b border-on-tertiary-container/30 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary">Natural Geometry</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Group Show · Museo Nacional de Bellas Artes, Buenos Aires</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container mt-2 md:mt-0">2022</span>
+</li>
+<li class="group py-8 border-b border-on-tertiary-container/30 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary">Archival Impressions</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Biennale of Contemporary Art, Madrid</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container mt-2 md:mt-0">2021</span>
+</li>
+<li class="group py-8 border-b border-on-tertiary-container/30 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-surface-container-low transition-colors duration-300 px-4 -mx-4">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary">Fossilized Modernity</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Kulturhaus Gallery, Berlin</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container mt-2 md:mt-0">2019</span>
+</li>
+</ul>
+<div class="mt-20 flex flex-col sm:flex-row gap-6">
+<button class="px-10 py-5 bg-secondary text-on-primary font-label-sm text-label-sm uppercase tracking-widest hover:opacity-90 transition-all duration-300">Download CV</button>
+<button class="px-10 py-5 border border-secondary text-secondary font-label-sm text-label-sm uppercase tracking-widest hover:bg-secondary hover:text-on-primary transition-all duration-300">Inquire Works</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-on-tertiary-container/20 flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 gap-gutter mt-auto w-full">
+<div class="font-headline-md text-headline-md text-primary">abyss artspace</div>
+<div class="flex gap-8 font-label-sm text-label-sm uppercase tracking-[0.2em] text-sepia-caption">
+<a class="hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="hover:text-primary transition-colors" href="#">Contact</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+</div>
+<div class="font-label-sm text-label-sm uppercase tracking-[0.1em] text-on-tertiary-container">
+            © abyss artspace. Valencia, ES.
+        </div>
+</footer>
+<script>
+        // Subtle micro-interaction for the "passe-partout" cards
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const pp = card.querySelector('.passe-partout');
+                if(pp) pp.style.padding = '35px';
+            });
+            card.addEventListener('mouseleave', () => {
+                const pp = card.querySelector('.passe-partout');
+                if(pp) pp.style.padding = '40px';
+            });
+        });
+
+        // Interactive Header Scroll Effect
+        let lastScroll = 0;
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > lastScroll && currentScroll > 100) {
+                header.classList.add('-translate-y-full');
+                header.classList.add('transition-transform');
+            } else {
+                header.classList.remove('-translate-y-full');
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+</body></html>
+
+<!-- About — abyss artspace (Refined) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About &amp; Contact | abyss artspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Literata:ital,wght@0,200..900;1,200..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#2B2725",
+                    "secondary-container": "#f5dbc9",
+                    "secondary-fixed": "#f8decc",
+                    "primary-fixed": "#e9e1dd",
+                    "on-tertiary-container": "#9f8c79",
+                    "on-primary": "#ffffff",
+                    "surface": "#F2EFE8",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#F2EFE8",
+                    "secondary": "#6e5b4d",
+                    "primary-container": "#2B2725",
+                    "surface-container-highest": "#e6e1e0",
+                    "on-secondary-fixed-variant": "#554337",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#d0c4be",
+                    "background": "#F2EFE8",
+                    "tertiary-container": "#322618",
+                    "on-secondary-container": "#725f51",
+                    "tertiary-fixed": "#f5dfc9",
+                    "outline": "#7f7570",
+                    "secondary-fixed-dim": "#dbc2b1",
+                    "inverse-on-surface": "#f4f0ef",
+                    "on-background": "#2B2725",
+                    "on-primary-fixed": "#1e1b19",
+                    "surface-container-low": "#EBE7DF",
+                    "on-surface-variant": "#4d4541",
+                    "inverse-surface": "#313030",
+                    "on-primary-container": "#948e8b",
+                    "primary-fixed-dim": "#cdc5c2",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#cdc5c2",
+                    "surface-tint": "#635d5b",
+                    "surface-variant": "#e6e1e0",
+                    "tertiary": "#1c1206",
+                    "on-tertiary-fixed": "#25190c",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed": "#26190e",
+                    "surface-container-high": "#ece7e6",
+                    "on-tertiary-fixed-variant": "#534434",
+                    "surface-container": "#f1edec",
+                    "on-primary-fixed-variant": "#4b4643",
+                    "surface-dim": "#ddd9d8",
+                    "on-error": "#ffffff",
+                    "on-surface": "#2B2725",
+                    "tertiary-fixed-dim": "#d8c3ae",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "brand-dark-brown": "#5C4A3D",
+                    "cream-input": "#FAF8F5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "passe-partout-sm": "16px",
+                    "passe-partout-lg": "48px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "80px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "body-md": ["Literata"],
+                    "headline-lg": ["EB Garamond"],
+                    "label-sm": ["Literata"],
+                    "headline-md": ["EB Garamond"],
+                    "body-lg": ["Literata"],
+                    "display-lg": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "500"}],
+                    "body-md": ["18px", {"lineHeight": "30px", "fontWeight": "400"}],
+                    "headline-lg": ["56px", {"lineHeight": "64px", "fontWeight": "500"}],
+                    "label-sm": ["13px", {"lineHeight": "18px", "letterSpacing": "0.12em", "fontWeight": "600"}],
+                    "headline-md": ["36px", {"lineHeight": "44px", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "34px", "fontWeight": "400"}],
+                    "display-lg": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.02em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #F2EFE8;
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            color: #2B2725;
+            scroll-behavior: smooth;
+        }
+        .passe-partout {
+            padding: 48px;
+            background-color: #EBE7DF;
+            border: 1px solid #d0c4be;
+        }
+        .asymmetric-line {
+            height: 1px;
+            background-color: #9f8c79;
+            width: 80%;
+            margin-left: 0;
+        }
+        .input-underline {
+            border-bottom: 1px solid #2B2725;
+            background-color: #FAF8F5;
+            border-top: 0;
+            border-left: 0;
+            border-right: 0;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+        .input-underline:focus {
+            outline: none;
+            border-bottom: 2px solid #5C4A3D;
+            ring: 0;
+        }
+        .sepia-tint {
+            filter: sepia(0.4) contrast(0.9) brightness(1.05);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-secondary-container selection:text-on-secondary-container">
+<header class="bg-surface dark:bg-surface border-b border-on-tertiary-container/30 flex justify-between items-center w-full px-8 md:px-20 py-6 max-w-full sticky top-0 z-50">
+<div class="font-headline-md text-headline-md font-medium text-primary dark:text-on-surface">abyss artspace</div>
+<nav class="hidden md:flex gap-8">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Exhibitions</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Artists</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Open Call</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Courses</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-primary border-b border-primary pb-1 transition-colors duration-300" href="#">About</a>
+</nav>
+<button class="md:hidden">
+<span class="material-symbols-outlined text-primary">menu</span>
+</button>
+</header>
+<main class="flex-grow">
+<!-- Hero Section / Mission Statement -->
+<section class="px-8 md:px-20 py-16 md:py-32 grid grid-cols-1 md:grid-cols-12 gap-12">
+<div class="md:col-span-7">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container mb-4 block">Our Philosophy</span>
+<h1 class="font-display-lg text-headline-lg md:text-display-lg text-primary mb-8 leading-tight">Curation as a <span class="italic font-normal">quiet</span> dialogue.</h1>
+<div class="asymmetric-line mb-12"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                abyss artspace serves as a sanctuary for contemporary thought in the heart of Valencia. We believe art is not merely an object for consumption, but a profound medium for introspection. Our mission is to bridge the gap between historical archival practices and the avant-garde, creating an environment where the viewer is invited to slow down, breathe, and engage with the tactile soul of each creation. 
+            </p>
+</div>
+<div class="md:col-span-5 flex flex-col justify-end">
+<div class="passe-partout relative overflow-hidden group">
+<img class="w-full h-80 object-cover grayscale opacity-90 transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist architectural photograph of a high-end art gallery in Valencia, featuring high ceilings, limewash walls, and a single abstract sculpture placed asymmetrically. The lighting is soft and natural, pouring in from a hidden skylight, creating a serene, museum-like atmosphere with deep, intellectual shadows and a Botanical Noir aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOrENcbYOp1gcKnVwXLQk4W_YlGcckGSvWFq3-6XLn852NuHe9RxzOz5OaVHQtnTeiWCopTTC4m7NIklRUZUkJ40NGCTNpF1XPHblSUQldJcM4rjVEb78B8D8q4bauTeW5oJII3Ig1i7myEUuF7Pt8IZDD7dSkWXTYFWr5W-9FChQIydcla3MKFOvfe5tc3HRxlopC5DHLGtthzJC0YZaLtv0TMo7mMvLcnan0MAtGx0dLGHDN83hzGeL02_yyFInjCbIajGU_KIqa"/>
+</div>
+</div>
+</section>
+<!-- Context & Contact Grid -->
+<section class="px-8 md:px-20 py-16 bg-surface-container-low border-t border-on-tertiary-container/10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<!-- Contact Information -->
+<div class="space-y-12">
+<div>
+<h3 class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container mb-6">Dialogue</h3>
+<div class="flex flex-col gap-4">
+<a class="font-headline-md text-headline-md text-on-secondary-fixed-variant hover:text-primary transition-colors underline decoration-1 underline-offset-8" href="mailto:hello@abyssartspace.es">hello@abyssartspace.es</a>
+<a class="font-headline-md text-headline-md text-on-secondary-fixed-variant hover:text-primary transition-colors underline decoration-1 underline-offset-8" href="#">@abyss_artspace</a>
+</div>
+</div>
+<div>
+<h3 class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container mb-4">Location</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 italic">
+                        Carrer del Museu, 4<br/>
+                        46003 Valencia, España
+                    </p>
+<!-- Small Embedded Map Placeholder -->
+<div class="w-full aspect-video border border-outline-variant transition-opacity sepia-tint overflow-hidden">
+<img class="w-full h-full object-cover" data-location="Valencia, Spain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWRjKndFy6QCnj489Bi7IuBv3qiZCCqunGMyXUd_PVrnByuLWV_ZJKQ53oQyw58na1bBaYBYD4GgisvPxddRRJLXFAviyBm9gixgGZP6CmZo4tW2HU6n1Sc2-es-qTfVLFzPhtwxvYz3U0lkpHiGit6hly32q91Jfo04tolyvnA_-8c4e6ysTBPc2o58RMItA-ifQQQ-wZ1Blj8GsZEIp_AVietVvLQjlblifhZaLCSUzl_ob96wncOyVsmVAvmmVslaqCBRqiY2dM"/>
+</div>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="md:col-span-2">
+<h3 class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container mb-10">Send an Inquiry</h3>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-widest" for="name">Name</label>
+<input class="input-underline py-3 font-body-md text-body-md" id="name" placeholder="Your name" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-widest" for="email">Email</label>
+<input class="input-underline py-3 font-body-md text-body-md" id="email" placeholder="your@email.com" type="email"/>
+</div>
+<div class="flex flex-col gap-2 md:col-span-2">
+<label class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-widest" for="message">Inquiry</label>
+<textarea class="input-underline py-3 font-body-md text-body-md resize-none" id="message" placeholder="How can we assist your exploration?" rows="4"></textarea>
+</div>
+<div class="md:col-span-2">
+<button class="px-12 py-5 bg-brand-dark-brown text-white font-label-sm text-label-sm uppercase tracking-widest hover:brightness-110 transition-all duration-300" type="submit">
+                            Submit Request
+                        </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-surface border-t border-on-tertiary-container/30 flex flex-col md:flex-row justify-between items-center px-8 md:px-20 py-12 gap-6 mt-auto">
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container">
+        © abyss artspace. Valencia, ES.
+    </div>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-secondary transition-colors" href="#">Instagram</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-secondary transition-colors" href="#">Contact</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-secondary transition-colors" href="#">Privacy</a>
+</div>
+</footer>
+<script>
+    // Simple form handling logic
+    const contactForm = document.querySelector('form');
+    if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'Sent';
+            btn.disabled = true;
+            btn.classList.add('opacity-50');
+            
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.disabled = false;
+                btn.classList.remove('opacity-50');
+                contactForm.reset();
+            }, 3000);
+        });
+    }
+</script>
+</body></html>
+
+<!-- Courses — abyss artspace (Refined) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&amp;family=Literata:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#161311",
+                        "secondary-container": "#f5dbc9",
+                        "secondary-fixed": "#f8decc",
+                        "primary-fixed": "#e9e1dd",
+                        "on-tertiary-container": "#9f8c79",
+                        "on-primary": "#ffffff",
+                        "surface": "#F2EFE8",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#F2EFE8",
+                        "secondary": "#5C4A3D",
+                        "primary-container": "#5C4A3D",
+                        "surface-container-highest": "#D8D0C4",
+                        "on-secondary-fixed-variant": "#554337",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#d0c4be",
+                        "background": "#F2EFE8",
+                        "tertiary-container": "#322618",
+                        "on-secondary-container": "#725f51",
+                        "tertiary-fixed": "#f5dfc9",
+                        "outline": "#7f7570",
+                        "secondary-fixed-dim": "#dbc2b1",
+                        "inverse-on-surface": "#f4f0ef",
+                        "on-background": "#1c1b1b",
+                        "on-primary-fixed": "#1e1b19",
+                        "surface-container-low": "#ece7e1",
+                        "on-surface-variant": "#4d4541",
+                        "inverse-surface": "#313030",
+                        "on-primary-container": "#948e8b",
+                        "primary-fixed-dim": "#cdc5c2",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#cdc5c2",
+                        "surface-tint": "#635d5b",
+                        "surface-variant": "#e6e1e0",
+                        "tertiary": "#1c1206",
+                        "on-tertiary-fixed": "#25190c",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#26190e",
+                        "surface-container-high": "#ece7e6",
+                        "on-tertiary-fixed-variant": "#534434",
+                        "surface-container": "#D8D0C4",
+                        "on-primary-fixed-variant": "#4b4643",
+                        "surface-dim": "#ddd9d8",
+                        "on-error": "#ffffff",
+                        "on-surface": "#1c1b1b",
+                        "tertiary-fixed-dim": "#d8c3ae",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "sepia-divider": "#9f8c79"
+                    },
+                    "spacing": {
+                        "passe-partout-sm": "16px",
+                        "passe-partout-lg": "48px",
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "80px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["EB Garamond"],
+                        "body-md": ["Literata"],
+                        "headline-lg": ["EB Garamond"],
+                        "label-sm": ["Literata"],
+                        "headline-md": ["EB Garamond"],
+                        "body-lg": ["Literata"],
+                        "display-lg": ["EB Garamond"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #F2EFE8;
+            background-image: url("https://www.transparenttextures.com/patterns/paper.png");
+            color: #1c1b1b;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .asymmetric-border {
+            border-bottom: 1px solid #9f8c79;
+            width: 90%;
+        }
+        .passe-partout {
+            padding: 48px;
+            background-color: #D8D0C4;
+        }
+        .sepia-tint {
+            filter: sepia(0.3) contrast(1.1) brightness(0.95);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface border-b border-on-tertiary-container/20 flex justify-between items-center w-full px-margin-desktop py-6 max-w-full docked full-width top-0 z-50">
+<div class="font-headline-md text-headline-md font-medium text-primary dark:text-on-surface">abyss artspace</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Exhibitions</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Artists</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Open Call</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-primary border-b border-primary pb-1" href="#">Courses</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="menu">menu</span>
+</div>
+</header>
+<main class="flex-grow w-full px-margin-mobile md:px-margin-desktop py-12 md:py-24">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-24">
+<!-- Hero Content -->
+<div class="md:col-span-7 flex flex-col">
+<nav class="mb-12">
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-widest">Valencia Workshop Series / 04</span>
+</nav>
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8 max-w-xl">Printmaking Course</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 italic max-w-2xl leading-relaxed">
+                A deep immersion into the alchemy of ink and paper. From the tactile relief of woodcuts to the delicate precision of drypoint etching, this course invites you to explore the archival weight of the printed word and image.
+            </p>
+<!-- Curriculum List -->
+<section class="mt-8">
+<h2 class="font-label-sm text-label-sm text-primary mb-6 uppercase tracking-widest">Curriculum</h2>
+<div class="space-y-0">
+<div class="py-6 flex justify-between items-baseline asymmetric-border">
+<span class="font-body-md text-body-md text-primary">01. Philosophy of the Archive &amp; Physicality</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">Week 1</span>
+</div>
+<div class="py-6 flex justify-between items-baseline asymmetric-border">
+<span class="font-body-md text-body-md text-primary">02. Relief Techniques: Woodcut &amp; Linoleum</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">Week 2-4</span>
+</div>
+<div class="py-6 flex justify-between items-baseline asymmetric-border">
+<span class="font-body-md text-body-md text-primary">03. Intaglio Methods: Drypoint on Copper</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">Week 5-8</span>
+</div>
+<div class="py-6 flex justify-between items-baseline asymmetric-border">
+<span class="font-body-md text-body-md text-primary">04. Final Portfolio &amp; Exhibition Preparation</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">Week 9-12</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Details Block / Sidebar -->
+<div class="md:col-span-5 flex flex-col">
+<div class="passe-partout border border-outline-variant/30 mb-12">
+<div class="aspect-[3/4] bg-surface-container-highest overflow-hidden border border-outline-variant/40 flex items-center justify-center">
+<img class="w-full h-full object-cover grayscale opacity-95 transition-transform duration-700 hover:scale-105 sepia-tint" data-alt="A moody, high-contrast black and white photograph of an artist's studio. In the center, a heavy vintage printing press sits on a wooden workbench, surrounded by ink-stained rollers, sharp carving tools, and stacks of handmade museum paper. The lighting is soft and directional, coming from a tall window, creating long shadows and emphasizing the tactile textures of the wood and metal. The aesthetic is curated, minimalist, and deeply historical, reflecting a sophisticated fine-arts atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7_G9c-5qXLp2iDxnQqr3FtD9DEWtGz9cLBLer4mGYe5L64WIkGY_7JKyVTwvPpUPsWJVP_HUhCw2EbQLA7JalTJYhFYeD6gkpDV9m7kaR0phkIfhxLOEXpUEhCHwnI5eA4KobxddbsHROTzUqrBfCN22lQOuZlafUORY63qlpqInoAlNVri8HAOedGc8NND0AbTqFcnk7j2B9i8SqZRyXFOJWbAyX4HbXSWGckLams5gPPbDt3X6xX9kNvKmvUaqkJaCSWEhyfBKL"/>
+</div>
+<div class="mt-8 space-y-6">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-widest">Audience</span>
+<p class="font-body-md text-body-md text-primary">Intermediate Artists &amp; Serious Collectors</p>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-widest">Duration</span>
+<p class="font-body-md text-body-md text-primary">12 Weeks / Saturdays 10:00 - 14:00</p>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-widest">Format</span>
+<p class="font-body-md text-body-md text-primary">In-Person Workshop, Valencia Studio</p>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-tertiary-container uppercase tracking-widest">Price</span>
+<p class="font-headline-md text-headline-md text-primary">850,00 €</p>
+</div>
+</div>
+<button class="mt-12 w-full bg-primary-container text-on-primary py-6 font-label-sm text-label-sm uppercase tracking-widest transition-all hover:brightness-110 active:opacity-70 focus:outline-none focus:ring-1 focus:ring-primary-container focus:ring-offset-2 shadow-sm">
+                    Enroll
+                </button>
+</div>
+<div class="px-6 border-l border-on-tertiary-container/30">
+<p class="font-label-sm text-label-sm text-on-tertiary-container italic leading-relaxed">
+                    Limited to 8 participants to ensure archival-quality guidance and individual press time. Materials provided by Abyss Artspace.
+                </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-on-tertiary-container/20 flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 gap-gutter mt-auto full-width">
+<div class="font-headline-md text-headline-md text-primary">abyss artspace</div>
+<div class="flex flex-col md:flex-row items-center gap-8">
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-secondary transition-colors" href="#">Instagram</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-secondary transition-colors" href="#">Contact</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container hover:text-secondary transition-colors" href="#">Privacy</a>
+</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container">
+            © abyss artspace. Valencia, ES.
+        </div>
+</div>
+</footer>
+<script>
+    // Subtle micro-interaction for list items
+    document.querySelectorAll('.asymmetric-border').forEach(item => {
+        item.addEventListener('mouseenter', () => {
+            item.style.borderColor = '#161311';
+            item.style.transition = 'border-color 0.4s ease';
+        });
+        item.addEventListener('mouseleave', () => {
+            item.style.borderColor = '#9f8c79';
+        });
+    });
+</script>
+</body></html>
+
+<!-- Open Call — abyss artspace (Refined) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Open Call — Printmaking Exhibition Vol.2 | abyss artspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Literata:ital,wght@0,200..900;1,200..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #F2EFE8;
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            -webkit-font-smoothing: antialiased;
+        }
+        .passe-partout {
+            padding: 48px;
+            background-color: #e9e5db;
+            border: 1px solid #d0c4be;
+        }
+        .divider-short {
+            height: 1px;
+            background-color: #9f8c79;
+            width: 90%;
+            margin-left: 0;
+        }
+        .asymmetric-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 80px;
+        }
+        @media (max-width: 1024px) {
+            .asymmetric-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+        }
+        input::placeholder, textarea::placeholder {
+            color: #9f8c79;
+            opacity: 0.6;
+        }
+        .custom-file-upload:hover {
+            border-color: #2B2725;
+        }
+        /* Warm Archival Tint for Images */
+        .archival-tint {
+            filter: sepia(0.15) contrast(0.95) brightness(1.02);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#2B2725",
+                      "secondary-container": "#f5dbc9",
+                      "secondary-fixed": "#f8decc",
+                      "primary-fixed": "#e9e1dd",
+                      "on-tertiary-container": "#9f8c79",
+                      "on-primary": "#ffffff",
+                      "surface": "#F2EFE8",
+                      "error-container": "#ffdad6",
+                      "surface-bright": "#F2EFE8",
+                      "secondary": "#6e5b4d",
+                      "primary-container": "#2B2725",
+                      "surface-container-highest": "#e6e1e0",
+                      "on-secondary-fixed-variant": "#554337",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#d0c4be",
+                      "background": "#F2EFE8",
+                      "tertiary-container": "#5C4A3D",
+                      "on-secondary-container": "#725f51",
+                      "tertiary-fixed": "#f5dfc9",
+                      "outline": "#7f7570",
+                      "secondary-fixed-dim": "#dbc2b1",
+                      "inverse-on-surface": "#f4f0ef",
+                      "on-background": "#2B2725",
+                      "on-primary-fixed": "#1e1b19",
+                      "surface-container-low": "#ede9df",
+                      "on-surface-variant": "#4d4541",
+                      "inverse-surface": "#313030",
+                      "on-primary-container": "#948e8b",
+                      "primary-fixed-dim": "#cdc5c2",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#cdc5c2",
+                      "surface-tint": "#635d5b",
+                      "surface-variant": "#e6e1e0",
+                      "tertiary": "#1c1206",
+                      "on-tertiary-fixed": "#25190c",
+                      "on-error-container": "#93000a",
+                      "on-secondary-fixed": "#26190e",
+                      "surface-container-high": "#ece7e6",
+                      "on-tertiary-fixed-variant": "#534434",
+                      "surface-container": "#e9e5db",
+                      "on-primary-fixed-variant": "#4b4643",
+                      "surface-dim": "#ddd9d8",
+                      "on-error": "#ffffff",
+                      "on-surface": "#2B2725",
+                      "tertiary-fixed-dim": "#d8c3ae",
+                      "on-tertiary": "#ffffff",
+                      "error": "#ba1a1a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0rem",
+                      "lg": "0rem",
+                      "xl": "0rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "passe-partout-sm": "16px",
+                      "passe-partout-lg": "48px",
+                      "unit": "8px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "80px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["EB Garamond"],
+                      "body-md": ["Literata"],
+                      "headline-lg": ["EB Garamond"],
+                      "label-sm": ["Literata"],
+                      "headline-md": ["EB Garamond"],
+                      "body-lg": ["Literata"],
+                      "display-lg": ["EB Garamond"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["38px", {"lineHeight": "46px", "fontWeight": "600"}],
+                      "body-md": ["17px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["52px", {"lineHeight": "60px", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                      "headline-md": ["34px", {"lineHeight": "42px", "fontWeight": "500"}],
+                      "body-lg": ["20px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                      "display-lg": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="bg-surface text-primary border-b border-on-tertiary-container/20 flex justify-between items-center w-full px-margin-desktop py-6 max-w-full sticky top-0 z-50">
+<div class="font-headline-md text-headline-md font-medium text-primary uppercase tracking-tighter">
+            abyss artspace
+        </div>
+<nav class="hidden md:flex gap-12">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Exhibitions</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Artists</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-primary border-b border-primary pb-1" href="#">Open Call</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">Courses</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-on-secondary-container hover:text-primary transition-colors duration-300" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary">menu</button>
+</div>
+</header>
+<main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-20">
+<!-- Hero Section -->
+<div class="mb-24">
+<div class="flex flex-col md:flex-row justify-between items-baseline gap-4 mb-8">
+<span class="font-label-sm text-label-sm uppercase text-on-tertiary-container">2026 Season</span>
+<div class="flex items-center gap-6 opacity-80">
+<span class="font-label-sm text-label-sm uppercase tracking-tighter text-primary">abyss artspace</span>
+<span class="text-on-tertiary-container">×</span>
+<span class="font-label-sm text-label-sm uppercase tracking-tighter text-primary">magber gallery</span>
+</div>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary mb-12 max-w-5xl">
+                Open Call — <br/>
+                Printmaking Exhibition Vol.2
+            </h1>
+<div class="divider-short mb-12 opacity-40"></div>
+<div class="flex flex-col md:flex-row gap-12 md:gap-32">
+<div>
+<p class="font-label-sm text-label-sm uppercase text-on-tertiary-container mb-2">Deadline for submission</p>
+<p class="font-headline-md text-headline-md text-primary">01.09.2026</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase text-on-tertiary-container mb-2">Location</p>
+<p class="font-headline-md text-headline-md text-primary">Valencia, Spain</p>
+</div>
+<div class="md:ml-auto max-w-sm">
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
+                        An exploration of physical ink, pressure, and the archival nature of the multiple. We invite contemporary printmakers to submit works that challenge the boundaries of the medium.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Content Grid -->
+<div class="asymmetric-grid">
+<!-- Left: Requirements -->
+<section class="space-y-16">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-10 underline underline-offset-8 decoration-1 decoration-on-tertiary-container/30">Participation Requirements</h2>
+<div class="space-y-14">
+<div class="flex gap-8 group">
+<span class="font-label-sm text-label-sm text-on-tertiary-container mt-2">01</span>
+<div>
+<h3 class="font-body-lg text-body-lg text-primary mb-4">Eligibility</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">The call is open to artists of all nationalities, ages 18 and above. We encourage submissions from both emerging and established practitioners whose work centers on traditional or experimental printmaking techniques.</p>
+</div>
+</div>
+<div class="flex gap-8 group">
+<span class="font-label-sm text-label-sm text-on-tertiary-container mt-2">02</span>
+<div>
+<h3 class="font-body-lg text-body-lg text-primary mb-4">Technique &amp; Medium</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Accepted techniques include but are not limited to: Etching, Lithography, Woodcut, Linocut, Silkscreen, and Monotype. Mixed media works are eligible provided printmaking is the primary component.</p>
+</div>
+</div>
+<div class="flex gap-8 group">
+<span class="font-label-sm text-label-sm text-on-tertiary-container mt-2">03</span>
+<div>
+<h3 class="font-body-lg text-body-lg text-primary mb-4">Submission Specs</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Artists may submit up to three (3) distinct works. Files must be provided in high-resolution PDF or JPG format. Original physical works must be available for exhibition if selected.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="passe-partout relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="relative z-10 flex flex-col md:flex-row gap-8 items-center">
+<div class="w-full md:w-1/3 aspect-square bg-surface border border-outline-variant flex items-center justify-center p-4">
+<img class="w-full h-full object-cover mix-blend-multiply opacity-80 archival-tint" data-alt="A monochromatic macro photograph of a vintage printing press roller with heavy black ink texture. The lighting is dramatic and moody, emphasizing the metallic sheen and the tactile quality of the ink against a soft, museum-lit background of ivory paper." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmc5wm5fGhaISmyMzdlJAPfVTIxz45xP2Skmbquo0UwB062wZk_G6mAL8_hK5vvcwaFQMGRZtKusosnHCiaMzsWIYQsHJ9hKuBBIagAt6uGaPpR7IG1LaAZpyLAKCraaeZF5bdhRI8sLFq7i0Q8tNuZACN6DymcU6l9guNy29_mWMqKva3pO7c3RNZe4wkD17vLCu6UL31gWtZo6aAbdhyBDpuQvxq4RXyHJUvTBC5FVVQlJXpPfoOzyVVA0lgfi65SB0XtuQkg2PV"/>
+</div>
+<div class="flex-1">
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-secondary mb-4">Curatorial Note</h4>
+<p class="font-body-md text-body-md text-primary italic leading-relaxed">
+                                "The second volume of our printmaking series focuses on the 'Residual Mark'—the ghost of the process that remains on the paper. We are looking for depth, not just replication."
+                            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Right: Form -->
+<aside class="relative">
+<div class="sticky top-32 border border-outline-variant p-8 md:p-12 bg-surface-container shadow-sm">
+<h2 class="font-headline-md text-headline-md text-primary mb-10">Application</h2>
+<form action="#" class="space-y-8" method="POST">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase text-on-tertiary-container" for="name">Full Name</label>
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline/40 focus:border-primary focus:ring-0 px-0 py-2 text-body-md font-body-md transition-all text-primary" id="name" name="name" required="" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase text-on-tertiary-container" for="email">Email Address</label>
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline/40 focus:border-primary focus:ring-0 px-0 py-2 text-body-md font-body-md transition-all text-primary" id="email" name="email" required="" type="email"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase text-on-tertiary-container" for="portfolio">Portfolio Link (URL)</label>
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline/40 focus:border-primary focus:ring-0 px-0 py-2 text-body-md font-body-md transition-all text-primary" id="portfolio" name="portfolio" placeholder="https://..." type="url"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-on-tertiary-container">Project Proposal (PDF)</label>
+<div class="relative group cursor-pointer border border-dashed border-outline-variant p-6 text-center bg-surface-container-low hover:bg-surface transition-colors custom-file-upload">
+<input class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" id="file" name="file" type="file"/>
+<span class="material-symbols-outlined text-on-tertiary-container group-hover:text-primary transition-colors">upload_file</span>
+<p class="font-label-sm text-label-sm mt-2 text-on-surface-variant">Drop file or click to browse</p>
+</div>
+</div>
+<div class="pt-6">
+<button class="w-full bg-tertiary-container text-surface py-5 font-label-sm text-label-sm uppercase tracking-widest hover:brightness-110 transition-all duration-300 flex justify-between items-center px-8" type="submit">
+                                Submit Application
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<p class="font-label-sm text-label-sm text-on-tertiary-container italic text-center opacity-70">
+                            A non-refundable application fee of €25 applies.
+                        </p>
+</form>
+</div>
+</aside>
+</div>
+<!-- Archival Image Section -->
+<section class="mt-32 border-t border-on-tertiary-container/20 pt-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-4">
+<div class="aspect-[3/4] bg-surface-container-high relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-90 hover:scale-105 transition-transform duration-700 archival-tint" data-alt="A high-contrast black and white photograph of a contemporary woodblock print. The image shows intricate, jagged lines representing an abstract landscape. The texture of the paper grain is visible, and the overall aesthetic is minimalist, archival, and sophisticated, perfectly suited for a high-end art gallery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWk3hI5I0WjZf_ZqGCIpEQyMj_ktAtxpmm_R0WZs0eJ2HdbP72GyvB0ChvtFZxyC-hxfnrmSjxXAaTWrYgv0X8r__bf50irHoNaNlrQf2xSxJCanM3g_iy4PY7y3JWg4D_ejXK6w8byiXoTbBxKXXo5dmyjUJ3hZKuVtp_GS6FOgc6hQfDUZfzXHc-cSd9Fm3Z4x3DPze1Tuf6uHo0Q77W1K-Q0iz90sgfYYoxPR-_f1trXCCY8umA-zfLY304xylA3D_heErrZm2y"/>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-label-sm text-label-sm uppercase text-primary">Reference A-12</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">Woodcut on Hahnemühle</span>
+</div>
+</div>
+<div class="space-y-4 md:mt-24">
+<div class="aspect-[3/4] bg-surface-container-high relative overflow-hidden">
+<img class="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-700 archival-tint" data-alt="A macro shot of copper etching plate being worked on with a sharp metal tool. Tiny shavings of copper are visible, catching soft studio light. The mood is industrial yet artistic, highlighting the painstaking craftsmanship of traditional printmaking in a clean, museum-focused environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEzUjxsYgPWP-mq-2br1C1VDVoYSONkfuk_JnujahPb2ZVhc3ciTKrE5_YTnuZTPVQYW8RPp3mtrSFrP72r4JTfHGiuCdJ7sSyIn0GzLrsSG20uvYa5jeh0fleuS71P9q40DSdBXZSQg8ndZlwQwp5NFlRvZt_uWFqOtt4AJGEtIxEaYVG3RrgWVhZlq2uizkfSCwQs_v66QubnILnRNA7Xi8etMVsOhf7V6nXyBE401tHQnMw1nWFg9fchlrdI5xWzbklU2puiGsZ"/>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-label-sm text-label-sm uppercase text-primary">Process Study</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">Intaglio Technique</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="aspect-[3/4] bg-surface-container-high relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-90 hover:scale-105 transition-transform duration-700 archival-tint" data-alt="An artistic photograph of a row of freshly printed lithographs hanging to dry on a thin wire in a sunlit artist's studio. The images are abstract and organic, using deep sepia and charcoal tones. The light is soft and diffused, creating a calm, intellectual atmosphere that resonates with high-end curation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZbFt1uLNOwVh0zaAB4iznpsebTzjv9CmELXKjIOVirx9eDWOo_8RcGDNEnLRXqapXSv1Q9QRM1j9iJmTbagqMf7PA4gi4ihy7TzRJVSY7DyO1FJhjmYBzWzqNVBChVDHXK-_hWNGPVrR80VHLIdwGIW3212AWx8NNTa_AQLYxM1cju2Ko-j8RUJtp73FGzMg9pCA75nwRWujmqtY621NQ9oWgyNrsn7kxlmhEyJl98KXixELQ3zXbW4T4LQySxFZ0hx2mXoB02bO5"/>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-label-sm text-label-sm uppercase text-primary">Archive Vol.1</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">Drying Phase, 2024</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface text-on-tertiary-container border-t border-on-tertiary-container/20 flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 gap-gutter w-full mt-auto">
+<div class="font-headline-md text-headline-md text-primary font-medium uppercase tracking-tighter">
+            abyss artspace
+        </div>
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="flex gap-8 font-label-sm text-label-sm uppercase tracking-widest text-primary">
+<a class="hover:text-secondary transition-colors" href="#">Instagram</a>
+<a class="hover:text-secondary transition-colors" href="#">Contact</a>
+<a class="hover:text-secondary transition-colors" href="#">Privacy</a>
+</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container/60">
+                © abyss artspace. Valencia, ES.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for form focus
+        const inputs = document.querySelectorAll('input, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.querySelector('label').classList.add('text-primary');
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.querySelector('label').classList.remove('text-primary');
+            });
+        });
+
+        // Scroll reveal logic for the images
+        const observerOptions = {
+            threshold: 0.1
+        };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, aside').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'ease-out');
+        });
+    </script>
+</body></html>
